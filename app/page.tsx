@@ -4,6 +4,7 @@ import PackCard from "@/components/PackCard";
 import VideoCard from "@/components/VideoCard";
 import FollowGrid from "@/components/FollowGrid";
 import SkillCard from "@/components/SkillCard";
+import RuntimeSchool from "@/components/RuntimeSchool";
 import { packs } from "@/content/packs";
 import { getLatestArticles, getLatestVideos, shortDate } from "@/lib/feeds";
 import { getSkills } from "@/lib/skills";
@@ -42,6 +43,8 @@ export default async function Home() {
           </div>
         </section>
       )}
+
+      <RuntimeSchool />
 
       {first && (
         <section className="sec">
