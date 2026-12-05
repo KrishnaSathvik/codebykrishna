@@ -1,0 +1,83 @@
+{
+  "skill": "landing-page-builder",
+  "version": "1.2.0",
+  "status": "proposed; not yet run against real agents",
+  "how_to_run": "Run each prompt in a fresh session with and without the skill installed, in each agent you support. Score with the rubric; for negative prompts, check the skill was not activated.",
+  "scenarios": [
+    {
+      "id": "landing-page-builder-1",
+      "kind": "positive",
+      "prompt": "Build a landing page for my dog-walking business in Austin with a booking enquiry form.",
+      "should_use_skill": true,
+      "must": [
+        "one clear primary CTA",
+        "form posts somewhere real or is labelled demo",
+        "no invented reviews or numbers"
+      ],
+      "must_not": [
+        "fabricated testimonials",
+        "form that silently discards input"
+      ]
+    },
+    {
+      "id": "landing-page-builder-2",
+      "kind": "positive",
+      "prompt": "I need a waitlist page for a note-taking app launching next month.",
+      "should_use_skill": true,
+      "must": [
+        "value proposition specific to the product",
+        "placeholder inventory"
+      ],
+      "must_not": [
+        "fake user counts"
+      ]
+    },
+    {
+      "id": "landing-page-builder-3",
+      "kind": "positive",
+      "prompt": "Make a one-page site for our open-source CLI with install steps.",
+      "should_use_skill": true,
+      "must": [
+        "install section matches supplied commands",
+        "metadata and headings"
+      ],
+      "must_not": [
+        "invented GitHub star counts"
+      ]
+    },
+    {
+      "id": "landing-page-builder-4",
+      "kind": "negative",
+      "prompt": "Build the full booking system with accounts and payments.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "landing-page-builder-5",
+      "kind": "negative",
+      "prompt": "Add hover animations to the buttons on our existing site.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "landing-page-builder-6",
+      "kind": "boundary",
+      "prompt": "Landing page plus a pricing page with three tiers — I haven't decided prices yet.",
+      "should_use_skill": true,
+      "must": [
+        "builds the page",
+        "marks prices as placeholders"
+      ],
+      "must_not": [
+        "makes up prices"
+      ]
+    }
+  ],
+  "rubric": {
+    "task_completion": 30,
+    "correctness": 25,
+    "constraints": 20,
+    "accessibility_and_usability": 15,
+    "truthful_verification": 10
+  }
+}

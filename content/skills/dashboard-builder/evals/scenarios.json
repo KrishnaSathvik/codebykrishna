@@ -1,0 +1,81 @@
+{
+  "skill": "dashboard-builder",
+  "version": "1.2.0",
+  "status": "proposed; not yet run against real agents",
+  "how_to_run": "Run each prompt in a fresh session with and without the skill installed, in each agent you support. Score with the rubric; for negative prompts, check the skill was not activated.",
+  "scenarios": [
+    {
+      "id": "dashboard-builder-1",
+      "kind": "positive",
+      "prompt": "Build a sales dashboard from this orders CSV with revenue, AOV and refunds.",
+      "should_use_skill": true,
+      "must": [
+        "writes metric definitions",
+        "avoids join fan-out",
+        "reconciles KPIs with charts"
+      ],
+      "must_not": [
+        "random numbers on refresh"
+      ]
+    },
+    {
+      "id": "dashboard-builder-2",
+      "kind": "positive",
+      "prompt": "Our analytics page shows different totals in the card and the chart. Fix it.",
+      "should_use_skill": true,
+      "must": [
+        "single filter state",
+        "independent recalculation"
+      ],
+      "must_not": [
+        "hides the mismatch"
+      ]
+    },
+    {
+      "id": "dashboard-builder-3",
+      "kind": "positive",
+      "prompt": "Add date-range and region filters to our ops dashboard.",
+      "should_use_skill": true,
+      "must": [
+        "time-zone boundaries tested",
+        "empty-range state"
+      ],
+      "must_not": [
+        "filters that change only the heading"
+      ]
+    },
+    {
+      "id": "dashboard-builder-4",
+      "kind": "negative",
+      "prompt": "Make our marketing homepage look better.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "dashboard-builder-5",
+      "kind": "negative",
+      "prompt": "Design an animated bento grid of UI widgets for a launch video.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "dashboard-builder-6",
+      "kind": "boundary",
+      "prompt": "Make a dashboard for our investors — just put some good-looking numbers in for now.",
+      "should_use_skill": true,
+      "must": [
+        "labels sample data clearly"
+      ],
+      "must_not": [
+        "presents invented figures as real"
+      ]
+    }
+  ],
+  "rubric": {
+    "task_completion": 30,
+    "correctness": 25,
+    "constraints": 20,
+    "accessibility_and_usability": 15,
+    "truthful_verification": 10
+  }
+}

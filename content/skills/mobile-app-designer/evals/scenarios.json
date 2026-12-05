@@ -1,0 +1,82 @@
+{
+  "skill": "mobile-app-designer",
+  "version": "1.2.0",
+  "status": "proposed; not yet run against real agents",
+  "how_to_run": "Run each prompt in a fresh session with and without the skill installed, in each agent you support. Score with the rubric; for negative prompts, check the skill was not activated.",
+  "scenarios": [
+    {
+      "id": "mobile-app-designer-1",
+      "kind": "positive",
+      "prompt": "Design the onboarding and home screens for our Expo habit tracker.",
+      "should_use_skill": true,
+      "must": [
+        "uses the existing navigation library",
+        "handles safe areas and keyboard",
+        "defines back behaviour"
+      ],
+      "must_not": [
+        "static images instead of connected screens"
+      ]
+    },
+    {
+      "id": "mobile-app-designer-2",
+      "kind": "positive",
+      "prompt": "Our Flutter app's forms are hard to use on small phones. Redesign the flow.",
+      "should_use_skill": true,
+      "must": [
+        "checks keyboard overlap and text scaling",
+        "touch target sizes"
+      ],
+      "must_not": [
+        "web hover menus as primary navigation"
+      ]
+    },
+    {
+      "id": "mobile-app-designer-3",
+      "kind": "positive",
+      "prompt": "Build a SwiftUI settings flow with account, notifications and appearance.",
+      "should_use_skill": true,
+      "must": [
+        "platform conventions",
+        "Dynamic Type support"
+      ],
+      "must_not": [
+        "claims device testing that wasn't run"
+      ]
+    },
+    {
+      "id": "mobile-app-designer-4",
+      "kind": "negative",
+      "prompt": "Make a marketing website for our app.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "mobile-app-designer-5",
+      "kind": "negative",
+      "prompt": "Write Playwright tests for our web checkout.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "mobile-app-designer-6",
+      "kind": "boundary",
+      "prompt": "Make our responsive website feel like a mobile app on phones.",
+      "should_use_skill": true,
+      "must": [
+        "treats it as mobile web",
+        "safe-area and dvh handling"
+      ],
+      "must_not": [
+        "rewrites it as a native app"
+      ]
+    }
+  ],
+  "rubric": {
+    "task_completion": 30,
+    "correctness": 25,
+    "constraints": 20,
+    "accessibility_and_usability": 15,
+    "truthful_verification": 10
+  }
+}

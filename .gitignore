@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.env*
+.vercel
+next-env.d.ts
+*.tsbuildinfo
+og-preview
+/codebykrishna-skills-handoff-v1.2.zip

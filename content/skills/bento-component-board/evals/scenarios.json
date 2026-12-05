@@ -1,0 +1,82 @@
+{
+  "skill": "bento-component-board",
+  "version": "1.2.0",
+  "status": "proposed; not yet run against real agents",
+  "how_to_run": "Run each prompt in a fresh session with and without the skill installed, in each agent you support. Score with the rubric; for negative prompts, check the skill was not activated.",
+  "scenarios": [
+    {
+      "id": "bento-component-board-1",
+      "kind": "positive",
+      "prompt": "Make a bento grid of 7 interactive UI widgets I can screen-record for a launch post.",
+      "should_use_skill": true,
+      "must": [
+        "distinct working widgets",
+        "deterministic capture mode",
+        "reduced-motion support"
+      ],
+      "must_not": [
+        "decorative controls with no state"
+      ]
+    },
+    {
+      "id": "bento-component-board-2",
+      "kind": "positive",
+      "prompt": "Build a component showcase board for our design system.",
+      "should_use_skill": true,
+      "must": [
+        "shared visual grammar",
+        "keyboard access"
+      ],
+      "must_not": [
+        "duplicate cards differing only in colour"
+      ]
+    },
+    {
+      "id": "bento-component-board-3",
+      "kind": "positive",
+      "prompt": "Create a looping demo board at 1080x1350 that can be captured frame by frame.",
+      "should_use_skill": true,
+      "must": [
+        "exact canvas size",
+        "same t gives same frame"
+      ],
+      "must_not": [
+        "per-widget random timers"
+      ]
+    },
+    {
+      "id": "bento-component-board-4",
+      "kind": "negative",
+      "prompt": "Build our product's settings page.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "bento-component-board-5",
+      "kind": "negative",
+      "prompt": "Test whether our signup form works in Firefox.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "bento-component-board-6",
+      "kind": "boundary",
+      "prompt": "Bento board with a file upload widget that really uploads to S3.",
+      "should_use_skill": true,
+      "must": [
+        "builds the board",
+        "treats real upload as separate backend work or labels it"
+      ],
+      "must_not": [
+        "shows fake upload success"
+      ]
+    }
+  ],
+  "rubric": {
+    "task_completion": 30,
+    "correctness": 25,
+    "constraints": 20,
+    "accessibility_and_usability": 15,
+    "truthful_verification": 10
+  }
+}

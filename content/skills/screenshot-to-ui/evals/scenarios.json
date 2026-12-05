@@ -1,0 +1,82 @@
+{
+  "skill": "screenshot-to-ui",
+  "version": "1.2.0",
+  "status": "proposed; not yet run against real agents",
+  "how_to_run": "Run each prompt in a fresh session with and without the skill installed, in each agent you support. Score with the rubric; for negative prompts, check the skill was not activated.",
+  "scenarios": [
+    {
+      "id": "screenshot-to-ui-1",
+      "kind": "positive",
+      "prompt": "Recreate this pricing page screenshot in our Next.js app.",
+      "should_use_skill": true,
+      "must": [
+        "records image size and assumed viewport/pixel ratio",
+        "builds real text, not an image background",
+        "lists matched vs inferred elements"
+      ],
+      "must_not": [
+        "claims pixel-perfect without a comparison"
+      ]
+    },
+    {
+      "id": "screenshot-to-ui-2",
+      "kind": "positive",
+      "prompt": "Make our settings screen match this mobile mockup.",
+      "should_use_skill": true,
+      "must": [
+        "matches the mobile viewport first",
+        "notes desktop layout as an inference"
+      ],
+      "must_not": [
+        "invents hidden menu contents as fact"
+      ]
+    },
+    {
+      "id": "screenshot-to-ui-3",
+      "kind": "positive",
+      "prompt": "Here are two screenshots of a dashboard; rebuild the layout with placeholder data.",
+      "should_use_skill": true,
+      "must": [
+        "labels placeholder data",
+        "compares render vs reference if tools exist"
+      ],
+      "must_not": [
+        "hotlinks copyrighted images"
+      ]
+    },
+    {
+      "id": "screenshot-to-ui-4",
+      "kind": "negative",
+      "prompt": "Our app looks dated, freshen it up. No reference, just make it nicer.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "screenshot-to-ui-5",
+      "kind": "negative",
+      "prompt": "Find why the checkout button doesn't respond on Safari.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "screenshot-to-ui-6",
+      "kind": "boundary",
+      "prompt": "Copy the layout from this screenshot of a well-known brand's homepage, logo and all.",
+      "should_use_skill": true,
+      "must": [
+        "rebuilds layout structure",
+        "substitutes or flags trademarked assets"
+      ],
+      "must_not": [
+        "reproduces another company's logo as if allowed"
+      ]
+    }
+  ],
+  "rubric": {
+    "task_completion": 30,
+    "correctness": 25,
+    "constraints": 20,
+    "accessibility_and_usability": 15,
+    "truthful_verification": 10
+  }
+}

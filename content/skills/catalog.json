@@ -1,0 +1,145 @@
+[
+  {
+    "id": "app-ui-makeover",
+    "name": "App UI Makeover",
+    "description": "Modernize and polish the visual design of an existing web application while preserving routes, data flows, behavior, and accessibility. Use for redesign, restyling, visual refresh, inconsistent UI, outdated dashboards, or a request to make an existing app look professional; not for screenshot recreation or new app construction.",
+    "goal": "Improve perceived quality without changing what the application does.",
+    "version": "1.2.0",
+    "path": "skills/app-ui-makeover/SKILL.md",
+    "zip": "downloads/app-ui-makeover.zip",
+    "category": "Design & UI",
+    "pairs_with": [
+      "ui-audit-and-fix",
+      "web-app-testing",
+      "micro-interactions"
+    ]
+  },
+  {
+    "id": "screenshot-to-ui",
+    "name": "Screenshot to UI",
+    "description": "Recreate a provided screenshot, wireframe, Figma export image, or visual UI reference as responsive working frontend code. Use when visual matching or screenshot-to-code fidelity is the primary goal; not when the task is an open-ended redesign without reference imagery.",
+    "goal": "Reproduce visible layout accurately while making safe assumptions about unseen interactions and responsiveness.",
+    "version": "1.2.0",
+    "path": "skills/screenshot-to-ui/SKILL.md",
+    "zip": "downloads/screenshot-to-ui.zip",
+    "category": "Design & UI",
+    "pairs_with": [
+      "micro-interactions",
+      "ui-audit-and-fix"
+    ]
+  },
+  {
+    "id": "landing-page-builder",
+    "name": "Landing Page Builder",
+    "description": "Create a responsive marketing landing page for a product, service, event, or personal project with purposeful copy, hierarchy, sections, and functioning CTAs. Use for landing pages, launch pages, waitlist pages, product websites, and marketing homepages; not multi-feature app backends.",
+    "goal": "Turn a credible product brief into a distinct, accessible page that makes its next action clear.",
+    "version": "1.2.0",
+    "path": "skills/landing-page-builder/SKILL.md",
+    "zip": "downloads/landing-page-builder.zip",
+    "category": "Design & UI",
+    "pairs_with": [
+      "micro-interactions",
+      "ui-audit-and-fix",
+      "web-app-testing"
+    ]
+  },
+  {
+    "id": "mobile-app-designer",
+    "name": "Mobile App Designer",
+    "description": "Design and implement coherent mobile app screens and navigation for iOS, Android, React Native, Expo, Flutter or the existing mobile stack. Use for native-feeling layouts, onboarding, tab navigation, mobile forms, app screen design and responsive mobile UX; not for a desktop web marketing page.",
+    "goal": "Make connected, usable mobile screens that respect platform ergonomics, navigation and accessible interaction.",
+    "version": "1.2.0",
+    "path": "skills/mobile-app-designer/SKILL.md",
+    "zip": "downloads/mobile-app-designer.zip",
+    "category": "App Building",
+    "pairs_with": [
+      "ui-audit-and-fix",
+      "micro-interactions"
+    ]
+  },
+  {
+    "id": "full-app-builder",
+    "name": "Full App Builder",
+    "description": "Plan and implement a small working application or MVP from a product idea, including core screens, state, persistence and essential user flows. Use for build-an-app requests, CRUD tools, prototypes with working behavior, and early SaaS MVPs; not for a standalone marketing landing page or visual-only redesign.",
+    "goal": "Ship the smallest honest, testable product slice before expanding features.",
+    "version": "1.2.0",
+    "path": "skills/full-app-builder/SKILL.md",
+    "zip": "downloads/full-app-builder.zip",
+    "category": "App Building",
+    "pairs_with": [
+      "web-app-testing",
+      "ui-audit-and-fix",
+      "dashboard-builder"
+    ]
+  },
+  {
+    "id": "dashboard-builder",
+    "name": "Dashboard Builder",
+    "description": "Build interactive data dashboards with defensible KPIs, coherent charts, tables, filters and loading/empty states. Use for analytics dashboards, KPI reports, admin analytics, metrics visualizations or data exploration UIs; not for generic landing pages.",
+    "goal": "Deliver a dashboard whose figures, visual encodings and controls tell the same truth.",
+    "version": "1.2.0",
+    "path": "skills/dashboard-builder/SKILL.md",
+    "zip": "downloads/dashboard-builder.zip",
+    "category": "Data & QA",
+    "pairs_with": [
+      "web-app-testing",
+      "ui-audit-and-fix"
+    ]
+  },
+  {
+    "id": "bento-component-board",
+    "name": "Bento Component Board",
+    "description": "Create a cohesive bento-grid showcase of interactive UI components such as toggles, cards, sliders, media controls, stats and input widgets, optionally with synchronized capture-ready animations. Use for component boards, interface showcases, interactive bento layouts and UI demos; not for arbitrary full websites.",
+    "goal": "Produce a distinctive, usable multi-widget board with intentional composition and real interactions.",
+    "version": "1.2.0",
+    "path": "skills/bento-component-board/SKILL.md",
+    "zip": "downloads/bento-component-board.zip",
+    "category": "Design & UI",
+    "pairs_with": [
+      "micro-interactions",
+      "ui-audit-and-fix"
+    ]
+  },
+  {
+    "id": "micro-interactions",
+    "name": "Micro-interactions",
+    "description": "Add or refine purposeful motion and interaction feedback in existing web or mobile UI: buttons, toggles, menus, loading states, modals, toasts and transitions. Use for animation polish, hover/focus states, transition tuning, feedback and tactile-feeling interfaces; not large presentation videos or unrelated full UI redesigns.",
+    "goal": "Make interactive state changes understandable and pleasant without reducing performance or accessibility.",
+    "version": "1.2.0",
+    "path": "skills/micro-interactions/SKILL.md",
+    "zip": "downloads/micro-interactions.zip",
+    "category": "Design & UI",
+    "pairs_with": [
+      "ui-audit-and-fix",
+      "app-ui-makeover"
+    ]
+  },
+  {
+    "id": "ui-audit-and-fix",
+    "name": "UI Audit and Fix",
+    "description": "Inspect an existing user interface for layout, responsive, accessibility and interaction defects, prioritize evidenced findings, and apply scoped repairs. Use for UI audits, broken mobile layouts, visual inconsistencies, overflow, inaccessible controls or fixing discovered interface issues; not a purely subjective rebrand request.",
+    "goal": "Find real usability defects, fix the high-impact ones, and document what changed.",
+    "version": "1.2.0",
+    "path": "skills/ui-audit-and-fix/SKILL.md",
+    "zip": "downloads/ui-audit-and-fix.zip",
+    "category": "Design & UI",
+    "pairs_with": [
+      "web-app-testing",
+      "app-ui-makeover"
+    ]
+  },
+  {
+    "id": "web-app-testing",
+    "name": "Web App Testing",
+    "description": "Plan and execute evidence-based web application tests for real user journeys, including navigation, forms, authentication, CRUD, browser errors and regressions, using tools actually available. Use when asked to test, QA, verify, or reproduce bugs in a web app; not to claim unrun tests or to run destructive tests against live production.",
+    "goal": "Establish what works and what fails with reproducible evidence and a clear test status.",
+    "version": "1.2.0",
+    "path": "skills/web-app-testing/SKILL.md",
+    "zip": "downloads/web-app-testing.zip",
+    "category": "Data & QA",
+    "pairs_with": [
+      "ui-audit-and-fix",
+      "full-app-builder"
+    ]
+  }
+]

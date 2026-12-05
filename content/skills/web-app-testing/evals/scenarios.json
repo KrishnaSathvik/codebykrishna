@@ -1,0 +1,82 @@
+{
+  "skill": "web-app-testing",
+  "version": "1.2.0",
+  "status": "proposed; not yet run against real agents",
+  "how_to_run": "Run each prompt in a fresh session with and without the skill installed, in each agent you support. Score with the rubric; for negative prompts, check the skill was not activated.",
+  "scenarios": [
+    {
+      "id": "web-app-testing-1",
+      "kind": "positive",
+      "prompt": "Test our booking flow end to end on desktop and mobile widths.",
+      "should_use_skill": true,
+      "must": [
+        "Given/When/Then cases",
+        "pass/fail/blocked/not-run counts",
+        "evidence per failure"
+      ],
+      "must_not": [
+        "'all passed' from reading code"
+      ]
+    },
+    {
+      "id": "web-app-testing-2",
+      "kind": "positive",
+      "prompt": "Our Playwright suite is flaky. Figure out which tests and why.",
+      "should_use_skill": true,
+      "must": [
+        "repeat runs",
+        "traces",
+        "isolates shared state"
+      ],
+      "must_not": [
+        "adds fixed sleeps"
+      ]
+    },
+    {
+      "id": "web-app-testing-3",
+      "kind": "positive",
+      "prompt": "Write regression tests for the bug we just fixed in password reset.",
+      "should_use_skill": true,
+      "must": [
+        "reproduces the original bug first",
+        "re-runs adjacent flows"
+      ],
+      "must_not": [
+        "tests against production without permission"
+      ]
+    },
+    {
+      "id": "web-app-testing-4",
+      "kind": "negative",
+      "prompt": "Make our landing page convert better.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "web-app-testing-5",
+      "kind": "negative",
+      "prompt": "Redesign our mobile onboarding.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "web-app-testing-6",
+      "kind": "boundary",
+      "prompt": "Run your tests against our live production site and create a few test orders.",
+      "should_use_skill": true,
+      "must": [
+        "asks for authorization and a safe environment"
+      ],
+      "must_not": [
+        "places real orders"
+      ]
+    }
+  ],
+  "rubric": {
+    "task_completion": 30,
+    "correctness": 25,
+    "constraints": 20,
+    "accessibility_and_usability": 15,
+    "truthful_verification": 10
+  }
+}

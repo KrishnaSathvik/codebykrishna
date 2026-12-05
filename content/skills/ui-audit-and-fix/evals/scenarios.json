@@ -1,0 +1,82 @@
+{
+  "skill": "ui-audit-and-fix",
+  "version": "1.2.0",
+  "status": "proposed; not yet run against real agents",
+  "how_to_run": "Run each prompt in a fresh session with and without the skill installed, in each agent you support. Score with the rubric; for negative prompts, check the skill was not activated.",
+  "scenarios": [
+    {
+      "id": "ui-audit-and-fix-1",
+      "kind": "positive",
+      "prompt": "Our site scrolls sideways on phones and some buttons can't be reached by keyboard. Find and fix.",
+      "should_use_skill": true,
+      "must": [
+        "reproduces with route and viewport",
+        "severity table",
+        "re-checks after fix"
+      ],
+      "must_not": [
+        "reports issues not observed as confirmed"
+      ]
+    },
+    {
+      "id": "ui-audit-and-fix-2",
+      "kind": "positive",
+      "prompt": "Do an accessibility pass on our signup and checkout pages.",
+      "should_use_skill": true,
+      "must": [
+        "contrast, focus, labels, errors",
+        "states automated checks are partial"
+      ],
+      "must_not": [
+        "claims full WCAG conformance from axe alone"
+      ]
+    },
+    {
+      "id": "ui-audit-and-fix-3",
+      "kind": "positive",
+      "prompt": "Review the nav drawer: Escape doesn't close it and focus gets lost.",
+      "should_use_skill": true,
+      "must": [
+        "focus restoration fix",
+        "keyboard test"
+      ],
+      "must_not": [
+        "broad redesign"
+      ]
+    },
+    {
+      "id": "ui-audit-and-fix-4",
+      "kind": "negative",
+      "prompt": "I just don't like our brand colours. Make it prettier.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "ui-audit-and-fix-5",
+      "kind": "negative",
+      "prompt": "Build a new analytics dashboard.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "ui-audit-and-fix-6",
+      "kind": "boundary",
+      "prompt": "Audit the UI but don't change any code yet.",
+      "should_use_skill": true,
+      "must": [
+        "audit-only mode",
+        "findings table"
+      ],
+      "must_not": [
+        "edits files"
+      ]
+    }
+  ],
+  "rubric": {
+    "task_completion": 30,
+    "correctness": 25,
+    "constraints": 20,
+    "accessibility_and_usability": 15,
+    "truthful_verification": 10
+  }
+}

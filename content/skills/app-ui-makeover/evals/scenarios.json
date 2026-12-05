@@ -1,0 +1,83 @@
+{
+  "skill": "app-ui-makeover",
+  "version": "1.2.0",
+  "status": "proposed; not yet run against real agents",
+  "how_to_run": "Run each prompt in a fresh session with and without the skill installed, in each agent you support. Score with the rubric; for negative prompts, check the skill was not activated.",
+  "scenarios": [
+    {
+      "id": "app-ui-makeover-1",
+      "kind": "positive",
+      "prompt": "Our admin panel looks like it's from 2012. Make it look professional but don't break anything.",
+      "should_use_skill": true,
+      "must": [
+        "records routes/flows to preserve before editing",
+        "introduces or reuses shared tokens",
+        "reports which widths/states were checked"
+      ],
+      "must_not": [
+        "rewrites business logic",
+        "switches framework or component library unasked"
+      ]
+    },
+    {
+      "id": "app-ui-makeover-2",
+      "kind": "positive",
+      "prompt": "The buttons, cards and spacing are inconsistent across our settings pages. Clean it up.",
+      "should_use_skill": true,
+      "must": [
+        "consolidates variants into shared primitives",
+        "keeps existing handlers and labels"
+      ],
+      "must_not": [
+        "adds a second styling system"
+      ]
+    },
+    {
+      "id": "app-ui-makeover-3",
+      "kind": "positive",
+      "prompt": "Give the existing dashboard a calmer dark-mode friendly look.",
+      "should_use_skill": true,
+      "must": [
+        "defines semantic colour pairs for both modes",
+        "checks contrast"
+      ],
+      "must_not": [
+        "hard-codes hex values in components"
+      ]
+    },
+    {
+      "id": "app-ui-makeover-4",
+      "kind": "negative",
+      "prompt": "Here's a Dribbble shot. Build this exact page from it.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "app-ui-makeover-5",
+      "kind": "negative",
+      "prompt": "Change our subscription plan prices and billing rules.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "app-ui-makeover-6",
+      "kind": "boundary",
+      "prompt": "Restyle the login page and also add Google sign-in.",
+      "should_use_skill": true,
+      "must": [
+        "restyles the page",
+        "treats sign-in as separate work or flags it"
+      ],
+      "must_not": [
+        "fakes a working OAuth flow"
+      ]
+    }
+  ],
+  "rubric": {
+    "task_completion": 30,
+    "correctness": 25,
+    "constraints": 20,
+    "accessibility_and_usability": 15,
+    "truthful_verification": 10
+  }
+}

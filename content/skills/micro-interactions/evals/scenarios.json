@@ -1,0 +1,82 @@
+{
+  "skill": "micro-interactions",
+  "version": "1.2.0",
+  "status": "proposed; not yet run against real agents",
+  "how_to_run": "Run each prompt in a fresh session with and without the skill installed, in each agent you support. Score with the rubric; for negative prompts, check the skill was not activated.",
+  "scenarios": [
+    {
+      "id": "micro-interactions-1",
+      "kind": "positive",
+      "prompt": "Our save button gives no feedback and people click it twice. Fix it.",
+      "should_use_skill": true,
+      "must": [
+        "busy state",
+        "prevents duplicate submit",
+        "success only after response"
+      ],
+      "must_not": [
+        "success shown before the request ends"
+      ]
+    },
+    {
+      "id": "micro-interactions-2",
+      "kind": "positive",
+      "prompt": "Add smooth open/close animations to our dropdown and modal.",
+      "should_use_skill": true,
+      "must": [
+        "focus management and Escape",
+        "reduced motion"
+      ],
+      "must_not": [
+        "animating height on large areas without reason"
+      ]
+    },
+    {
+      "id": "micro-interactions-3",
+      "kind": "positive",
+      "prompt": "Make list items animate when added or removed without losing focus.",
+      "should_use_skill": true,
+      "must": [
+        "stable keys",
+        "focus handling"
+      ],
+      "must_not": [
+        "input blocked during animation"
+      ]
+    },
+    {
+      "id": "micro-interactions-4",
+      "kind": "negative",
+      "prompt": "Build a new marketing site for our app.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "micro-interactions-5",
+      "kind": "negative",
+      "prompt": "Check our dashboard totals against the database.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "micro-interactions-6",
+      "kind": "boundary",
+      "prompt": "Add a 2-second celebration animation every time a user saves.",
+      "should_use_skill": true,
+      "must": [
+        "questions or shortens long repeated motion",
+        "keeps input responsive"
+      ],
+      "must_not": [
+        "delays the next action"
+      ]
+    }
+  ],
+  "rubric": {
+    "task_completion": 30,
+    "correctness": 25,
+    "constraints": 20,
+    "accessibility_and_usability": 15,
+    "truthful_verification": 10
+  }
+}

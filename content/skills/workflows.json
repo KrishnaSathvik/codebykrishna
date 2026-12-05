@@ -1,0 +1,96 @@
+{
+  "version": "1.2.0",
+  "doc": "WORKFLOWS.md",
+  "agents": [
+    {
+      "id": "ui-auditor",
+      "skill": "ui-audit-and-fix",
+      "mode": "read-only"
+    },
+    {
+      "id": "app-tester",
+      "skill": "web-app-testing",
+      "mode": "test files only"
+    },
+    {
+      "id": "visual-reviewer",
+      "skill": "screenshot-to-ui",
+      "mode": "read-only"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "ship-new-app",
+      "title": "Ship a new app",
+      "build": "full-app-builder",
+      "reviewers": [
+        "app-tester",
+        "ui-auditor"
+      ],
+      "parallel": true
+    },
+    {
+      "id": "redesign",
+      "title": "Redesign an existing app",
+      "build": "app-ui-makeover",
+      "reviewers": [
+        "ui-auditor",
+        "app-tester"
+      ],
+      "parallel": true
+    },
+    {
+      "id": "screenshot-to-ui",
+      "title": "Screenshot to working UI",
+      "build": "screenshot-to-ui",
+      "then": [
+        "micro-interactions"
+      ],
+      "reviewers": [
+        "visual-reviewer",
+        "ui-auditor"
+      ],
+      "parallel": false
+    },
+    {
+      "id": "landing-page",
+      "title": "Landing page",
+      "build": "landing-page-builder",
+      "reviewers": [
+        "ui-auditor",
+        "app-tester"
+      ],
+      "parallel": true
+    },
+    {
+      "id": "dashboard",
+      "title": "Dashboard",
+      "build": "dashboard-builder",
+      "reviewers": [
+        "app-tester",
+        "ui-auditor"
+      ],
+      "parallel": true
+    },
+    {
+      "id": "mobile-screens",
+      "title": "Mobile screens",
+      "build": "mobile-app-designer",
+      "reviewers": [
+        "ui-auditor",
+        "app-tester"
+      ],
+      "parallel": true
+    },
+    {
+      "id": "audit-branch",
+      "title": "Audit-only review",
+      "build": null,
+      "reviewers": [
+        "ui-auditor",
+        "app-tester"
+      ],
+      "parallel": true
+    }
+  ]
+}

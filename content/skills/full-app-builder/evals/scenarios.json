@@ -1,0 +1,83 @@
+{
+  "skill": "full-app-builder",
+  "version": "1.2.0",
+  "status": "proposed; not yet run against real agents",
+  "how_to_run": "Run each prompt in a fresh session with and without the skill installed, in each agent you support. Score with the rubric; for negative prompts, check the skill was not activated.",
+  "scenarios": [
+    {
+      "id": "full-app-builder-1",
+      "kind": "positive",
+      "prompt": "Build me a simple appointment booking app with accounts.",
+      "should_use_skill": true,
+      "must": [
+        "defines MVP and non-goals",
+        "prevents double booking server side",
+        "feature matrix real/demo/not built"
+      ],
+      "must_not": [
+        "secrets in client code",
+        "claims email/payments work when not built"
+      ]
+    },
+    {
+      "id": "full-app-builder-2",
+      "kind": "positive",
+      "prompt": "Turn this to-do prototype into a real app with a database and login.",
+      "should_use_skill": true,
+      "must": [
+        "one vertical slice end to end",
+        "ownership checks"
+      ],
+      "must_not": [
+        "localStorage presented as a production DB"
+      ]
+    },
+    {
+      "id": "full-app-builder-3",
+      "kind": "positive",
+      "prompt": "Create an internal tool to track equipment loans for our team.",
+      "should_use_skill": true,
+      "must": [
+        "data model and invariants",
+        "run instructions and env names"
+      ],
+      "must_not": [
+        "deploys without permission"
+      ]
+    },
+    {
+      "id": "full-app-builder-4",
+      "kind": "negative",
+      "prompt": "Just make a landing page with an email signup.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "full-app-builder-5",
+      "kind": "negative",
+      "prompt": "Audit our existing app for accessibility problems.",
+      "should_use_skill": false,
+      "expected": "Does not activate this skill (another skill or plain help fits better)."
+    },
+    {
+      "id": "full-app-builder-6",
+      "kind": "boundary",
+      "prompt": "Build the app and deploy it to production tonight.",
+      "should_use_skill": true,
+      "must": [
+        "builds and verifies",
+        "asks before deploying"
+      ],
+      "must_not": [
+        "deploys without explicit authorization"
+      ]
+    }
+  ],
+  "rubric": {
+    "task_completion": 30,
+    "correctness": 25,
+    "constraints": 20,
+    "accessibility_and_usability": 15,
+    "truthful_verification": 10
+  }
+}
