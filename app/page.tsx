@@ -24,6 +24,27 @@ export default async function Home() {
       <h1 className="sr">Code by Krishna</h1>
       <section className="sec">
         <div className="sh">
+          <h2>Guides</h2>
+        </div>
+        <Link className="pack shot" href="/guides/gpt-6-3-astra">
+          <div className="l">
+            <span className="k">New · Dec 11, 2026</span>
+            <h3>
+              GPT-6.3 Astra,
+              <br />
+              <span>explained.</span>
+            </h3>
+            <p>What&apos;s new, what it costs, and the catches. Benchmarks, pricing, and prompts you can copy into ChatGPT or Codex.</p>
+            <span className="btn">Open the guide →</span>
+          </div>
+          <div className="r">
+            <img src="/guides/gpt-6-3-astra/img/hero.jpg" alt="" />
+          </div>
+        </Link>
+      </section>
+
+      <section className="sec">
+        <div className="sh">
           <h2>Prompt packs</h2>
           {packs.length > 1 && <Link className="more" href="/prompts">All packs →</Link>}
         </div>

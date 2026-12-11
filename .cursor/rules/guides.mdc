@@ -1,0 +1,16 @@
+---
+description: When adding a shared guide, leave out the author follow footer
+alwaysApply: true
+---
+
+# Guides
+
+When a guide is added to the site (a ZIP, HTML page, or similar handoff), publish the guide content only.
+
+Do not include the closing author card: the Pip avatar, "Code by Krishna", "More data and AI breakdowns, every week.", or "Follow @codebykrishna". The site already has its own header and footer.
+
+Drop that block even if it is in the source file. Do not restyle it or move it. The same applies to every future guide.
+
+Rewrite the opening paragraph for the guide in front of you. It should read as a few plain sentences about what this guide is actually about. Do not leave a colon followed by a list of section names.
+
+Make the sources section easy to scan. Each source is its own row: a short title, a line saying what it is or who published it, and the link. Do not leave sources as a plain underlined bullet list.
