@@ -1,16 +1,48 @@
 ---
-description: When adding a shared guide, leave out the author follow footer
+description: How to publish a new ZIP or HTML guide, including titles and share cards
 alwaysApply: true
 ---
 
 # Guides
 
-When a guide is added to the site (a ZIP, HTML page, or similar handoff), publish the guide content only.
+When a guide is added (a ZIP, an HTML page, or a similar handoff), follow this checklist. One title and one description are used everywhere.
 
-Do not include the closing author card: the Pip avatar, "Code by Krishna", "More data and AI breakdowns, every week.", or "Follow @codebykrishna". The site already has its own header and footer.
+## Content
 
-Drop that block even if it is in the source file. Do not restyle it or move it. The same applies to every future guide.
+Publish the guide content only. Drop the closing author card even if it is in the source: the Pip avatar, "Code by Krishna", "More data and AI breakdowns, every week.", and "Follow @codebykrishna". Do not restyle it or move it. Do not copy `pip_small.png` into `public/`.
 
-Rewrite the opening paragraph for the guide in front of you. It should read as a few plain sentences about what this guide is actually about. Do not leave a colon followed by a list of section names.
+Rewrite the opening as a few plain sentences about this guide. Do not leave a colon followed by a list of section names.
 
-Make the sources section easy to scan. Each source is its own row: a short title, a line saying what it is or who published it, and the link. Do not leave sources as a plain underlined bullet list.
+Sources are rows, not a plain underlined list. Each row has a short title, a line saying what it is or who published it, and the link.
+
+The public title is a sentence someone would search for or text to a friend. Do not lead with an internal name from the file or the diagram. "AI tools pyramid" is the drawing. The title is "Which AI tools are worth paying for."
+
+The description says what the reader gets out of it, in normal sentences. It is not a list of section names.
+
+## Same words everywhere
+
+Put `title` and `description` in `app/guides/<slug>/share.ts` and import them. Do not copy the strings by hand.
+
+Use that title for the browser title, the page H1, the home card, Open Graph, Twitter, the JSON-LD headline, `llms.txt`, and the share-image alt. The layout already adds " · Code by Krishna", so leave the site name out of the title.
+
+Use that description for the meta description, Open Graph, Twitter, JSON-LD, `llms.txt`, the home-card text, and the share-image subtitle.
+
+On the page and the home card, break the title into two lines. The first line is black. The second line is the gray `<span>`. Put a line break before the span so the gray line stays together on a phone. The share image uses the same break as a newline in the poster title, so a name like GPT-6.3 keeps its hyphen.
+
+No date on the home card.
+
+## Share card
+
+Add `app/guides/<slug>/opengraph-image.tsx` using `ogImage` from `lib/og.tsx`, the same way prompts and skills do. Eyebrow is "Guide". Title is the two-line poster title. Subtitle is the shared description. Set `openGraph.url` to the guide path. The card is 1200×630.
+
+## Page
+
+- Route: `app/guides/<slug>/page.tsx`, a server component. Body in `components/<Name>Guide.tsx`. Styles in `guide.css`, imported by the page.
+- Build the guide as React elements. Convert `class` to `className` and image paths to `/guides/<slug>/`.
+- The guide is the full width of the site wrap. Do not center it in a narrow column.
+- Scope CSS under `.guide`. Put variables on `.guide`, not `:root`. Do not emit `.guide @media`, `.guide body`, `.guide .wrap`, `.guide .btn`, or `.guide .foot`.
+- Before keeping a class from the source HTML, check `app/globals.css`. `.top` is the sticky site header. `.ic` is a 48px site icon. Rename those, or reset them, so a diagram layer does not stick or collapse. The site's minimum-width reset collapses icon rows; give the row `width: 100%`.
+- A wide diagram is capped and centered, about `min(100%, 720px)`, so it still reads as that shape on the full-width page.
+- Add an `Article` JSON-LD block with the shared title, description, path, and date.
+- Add the URL to `app/sitemap.ts` and a home card under Guides in `app/page.tsx`.
+- Add the guide to `app/llms.txt/route.ts` by importing `share.ts`.

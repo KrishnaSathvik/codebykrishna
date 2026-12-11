@@ -17,6 +17,8 @@ export type Pack = {
   summary: string;
   label: string;
   published: string;
+  seoTitle?: string;
+  seoDescription?: string;
   cover: string[];
   howTo: string[];
   tips: { title: string; text: string }[];
@@ -32,6 +34,9 @@ export const packs: Pack[] = [
       "Spotify, Netflix, YouTube, Google, AI and Life editions. Copy one, paste it into ChatGPT, Claude or Gemini, and see your 2026.",
     label: "6 prompts",
     published: "2026-12-04",
+    seoTitle: "2026 Wrapped prompts for ChatGPT, Claude, and Gemini",
+    seoDescription:
+      "Six prompts that turn your year into a Wrapped: Spotify, Netflix, YouTube, Google, ChatGPT, and life. Copy one into ChatGPT, Claude, or Gemini.",
     cover: ["/logos/spotify.svg", "/logos/netflix.svg", "/logos/youtube.svg", "/logos/google.svg", "/logos/chatgpt.png", "/brand/pip.png"],
     howTo: [
       "Open the AI app you use most, with memory on.",

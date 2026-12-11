@@ -11,8 +11,9 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const pack = getPack((await params).slug);
   if (!pack) return {};
-  const title = `${pack.titleTop} ${pack.titleBottom}`;
-  return { title, description: pack.summary, alternates: { canonical: `/prompts/${pack.slug}` }, openGraph: { title, description: pack.summary } };
+  const title = pack.seoTitle ?? `${pack.titleTop} ${pack.titleBottom}`;
+  const description = pack.seoDescription ?? pack.summary;
+  return { title, description, alternates: { canonical: `/prompts/${pack.slug}` }, openGraph: { title, description } };
 }
 
 export default async function PackPage({ params }: { params: Promise<{ slug: string }> }) {

@@ -22,6 +22,11 @@ const ink = "#0d0d0d";
 
 // Pick a two-line break and a size that actually fits the left column.
 function layoutTitle(title: string) {
+  if (title.includes("\n")) {
+    const longest = Math.max(...title.split("\n").map((line) => line.length));
+    const size = Math.max(52, Math.min(84, Math.floor(560 / (longest * 0.56))));
+    return { text: title, size };
+  }
   const parts = title.split(/ |-/);
   const candidates = [title];
   for (let i = 1; i < parts.length; i++) {

@@ -26,21 +26,41 @@ export default async function Home() {
         <div className="sh">
           <h2>Guides</h2>
         </div>
+        <div className="packs">
+        <Link className="pack" href="/guides/ai-tools-pyramid">
+          <div className="l">
+            <h3>
+              Which AI tools
+              <br />
+              <span>are worth paying for.</span>
+            </h3>
+            <p>One plan, about $20 a month, covers Claude, ChatGPT, or Gemini and a coding agent. Hosting, databases, and app builders still have free tiers.</p>
+            <span className="btn">Open the guide →</span>
+          </div>
+          <div className="r">
+            <div><img src="/guides/ai-tools-pyramid/logos/t/claude.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/chatgpt.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/gemini.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/cursor.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/supabase.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/vercel.svg" alt="" /></div>
+          </div>
+        </Link>
         <Link className="pack shot" href="/guides/gpt-6-3-astra">
           <div className="l">
-            <span className="k">New · Dec 11, 2026</span>
             <h3>
-              GPT-6.3 Astra,
+              GPT-6.3 Astra
               <br />
-              <span>explained.</span>
+              <span>can watch and listen.</span>
             </h3>
-            <p>What&apos;s new, what it costs, and the catches. Benchmarks, pricing, and prompts you can copy into ChatGPT or Codex.</p>
+            <p>One request can also keep working for hours. How it compares with Claude and Gemini, and what you pay to use it.</p>
             <span className="btn">Open the guide →</span>
           </div>
           <div className="r">
             <img src="/guides/gpt-6-3-astra/img/hero.jpg" alt="" />
           </div>
         </Link>
+        </div>
       </section>
 
       <section className="sec">

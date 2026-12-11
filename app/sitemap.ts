@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: u("/"), changeFrequency: "daily", priority: 1 },
     { url: u("/prompts"), changeFrequency: "weekly", priority: 0.8 },
+    { url: u("/guides/ai-tools-pyramid"), lastModified: "2026-12-11", changeFrequency: "monthly", priority: 0.8 },
     { url: u("/guides/gpt-6-3-astra"), lastModified: "2026-12-11", changeFrequency: "monthly", priority: 0.8 },
     ...packs.map((p) => ({ url: u(`/prompts/${p.slug}`), lastModified: p.published, changeFrequency: "monthly" as const, priority: 0.7 })),
     { url: u("/skills"), changeFrequency: "weekly", priority: 0.8 },

@@ -1,22 +1,30 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AstraGuide from "@/components/AstraGuide";
+import JsonLd from "@/components/JsonLd";
+import { articleJsonLd } from "@/lib/jsonld";
+import { description, title } from "./share";
 import "./guide.css";
-
-const title = "GPT-6.3 Astra, explained";
-const description =
-  "OpenAI released GPT-6.3 Astra on December 11, 2026. It can watch and listen on its own, and one request can keep working for hours. This walks through what changed, what the benchmarks really say, and what it costs.";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/guides/gpt-6-3-astra" },
-  openGraph: { title, description },
+  openGraph: { title, description, url: "/guides/gpt-6-3-astra" },
 };
 
 export default function AstraGuidePage() {
   return (
     <>
+      <JsonLd
+        data={articleJsonLd({
+          headline: title,
+          description,
+          path: "/guides/gpt-6-3-astra",
+          datePublished: "2026-12-11",
+          image: "/guides/gpt-6-3-astra/img/hero.jpg",
+        })}
+      />
       <Link className="back" href="/">← Back</Link>
       <AstraGuide />
     </>

@@ -1,8 +1,14 @@
 import type { Metadata } from "next";
 import PackCard from "@/components/PackCard";
 import { packs } from "@/content/packs";
+import { promptsIndex } from "@/lib/search";
 
-export const metadata: Metadata = { title: "Prompt packs", description: "Copy-and-paste prompt packs for ChatGPT, Claude and Gemini.", alternates: { canonical: "/prompts" } };
+export const metadata: Metadata = {
+  title: promptsIndex.title,
+  description: promptsIndex.description,
+  alternates: { canonical: "/prompts" },
+  openGraph: { title: promptsIndex.title, description: promptsIndex.description },
+};
 
 export default function PromptsPage() {
   const list = [...packs].sort((a, b) => b.published.localeCompare(a.published));

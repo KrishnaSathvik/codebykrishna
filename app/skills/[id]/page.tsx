@@ -8,6 +8,7 @@ import SkillCard from "@/components/SkillCard";
 import SkillIcon from "@/components/SkillIcon";
 import { getSkill, getSkills, getWorkflows } from "@/lib/skills";
 import { categorySlug } from "@/lib/skill-types";
+import { skillSearchMeta } from "@/lib/search";
 
 export const dynamicParams = false;
 
@@ -19,8 +20,8 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   const skill = getSkills().find((s) => s.id === id);
   if (!skill) return {};
-  const title = `${skill.name} skill`;
-  return { title, description: skill.goal, alternates: { canonical: `/skills/${skill.id}` }, openGraph: { title, description: skill.goal } };
+  const { title, description } = skillSearchMeta(skill.id, skill.name, skill.goal);
+  return { title, description, alternates: { canonical: `/skills/${skill.id}` }, openGraph: { title, description } };
 }
 
 export default async function SkillPage({ params }: { params: Promise<{ id: string }> }) {

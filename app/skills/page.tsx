@@ -3,14 +3,13 @@ import Link from "next/link";
 import SkillCatalog from "@/components/SkillCatalog";
 import InstallTabs, { type InstallTab } from "@/components/InstallTabs";
 import { getSkills, getWorkflows } from "@/lib/skills";
-
-const description = "Drop-in instructions that teach your AI coding agent one job.";
+import { skillsIndex } from "@/lib/search";
 
 export const metadata: Metadata = {
-  title: "Skills",
-  description,
+  title: skillsIndex.title,
+  description: skillsIndex.description,
   alternates: { canonical: "/skills" },
-  openGraph: { title: "Skills", description },
+  openGraph: { title: skillsIndex.title, description: skillsIndex.description },
 };
 
 const allInstall: InstallTab[] = [
@@ -47,7 +46,7 @@ export default function SkillsPage() {
       <Link className="back" href="/">← Back</Link>
       <section className="sec after-back">
         <h1 className="pt">Skills</h1>
-        <p className="lede">{description}</p>
+        <p className="lede">Drop-in instructions that teach your AI coding agent one job.</p>
         <div className="cat">
           <SkillCatalog skills={skills} />
         </div>

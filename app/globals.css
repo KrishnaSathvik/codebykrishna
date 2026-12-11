@@ -51,8 +51,13 @@ h2, .pt { font-size: clamp(26px, 3.4vw, 36px); letter-spacing: -0.03em; line-hei
 .pack .r div { background: var(--soft); border-radius: 16px; aspect-ratio: 1; display: grid; place-items: center; }
 .pack .r img { width: 52%; height: 52%; object-fit: contain; border-radius: 10px; }
 .packs { display: grid; gap: 18px; }
-.pack.shot .r { display: block; padding: 0; overflow: hidden; background: #070b16; }
-.pack.shot .r img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; aspect-ratio: 16 / 10; }
+.pack .l, .pack .r { min-width: 0; }
+.pack.shot .r { display: block; position: relative; padding: 0; overflow: hidden; background: #070b16; align-self: stretch; }
+.pack.shot .r img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; border-radius: 0; }
+@media (max-width: 960px) {
+  .pack.shot { grid-template-columns: 1fr; }
+  .pack.shot .r { aspect-ratio: 16 / 10; margin: 0 14px 14px; }
+}
 @media (max-width: 760px) { .pack { grid-template-columns: 1fr; } .pack .r { margin: 0 14px 14px; } }
 
 /* Runtime School */

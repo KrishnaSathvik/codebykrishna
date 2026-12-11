@@ -1,0 +1,73 @@
+import { packs } from "@/content/packs";
+import { getSkills } from "@/lib/skills";
+import { description as pyramidDescription, title as pyramidTitle } from "@/app/guides/ai-tools-pyramid/share";
+import { description as astraDescription, title as astraTitle } from "@/app/guides/gpt-6-3-astra/share";
+import { promptsIndex, skillSearchMeta, skillsIndex } from "@/lib/search";
+import { site, socials } from "@/lib/site";
+
+function link(title: string, path: string, note: string) {
+  return `- [${title}](${site.url}${path}): ${note}`;
+}
+
+export function GET() {
+  const guides = [
+    link(
+      pyramidTitle,
+      "/guides/ai-tools-pyramid",
+      pyramidDescription,
+    ),
+    link(
+      astraTitle,
+      "/guides/gpt-6-3-astra",
+      astraDescription,
+    ),
+  ];
+
+  const packLinks = [...packs]
+    .sort((a, b) => b.published.localeCompare(a.published))
+    .map((p) => link(p.seoTitle ?? `${p.titleTop} ${p.titleBottom}`, `/prompts/${p.slug}`, p.seoDescription ?? p.summary));
+
+  const skillLinks = getSkills().map((s) => {
+    const seo = skillSearchMeta(s.id, s.name, s.goal);
+    return link(seo.title, `/skills/${s.id}`, seo.description);
+  });
+
+  const elsewhere = socials
+    .filter((s) => s.href.startsWith("http"))
+    .map((s) => `- [${s.name}](${s.href}): ${s.handle ?? site.name}`);
+
+  const body = [
+    `# ${site.name}`,
+    "",
+    "> Prompt packs, AI coding skills, videos and writing.",
+    "",
+    "Code by Krishna publishes copy-and-paste prompt packs, downloadable AI coding skills for Claude Code, Codex and Cursor, and written guides. Videos are on YouTube. Writing is on Medium and DEV.",
+    "",
+    "## Guides",
+    "",
+    ...guides,
+    "",
+    "## Prompt packs",
+    "",
+    link("Prompt packs", "/prompts", promptsIndex.description),
+    ...packLinks,
+    "",
+    "## Skills",
+    "",
+    link("Skills", "/skills", skillsIndex.description),
+    ...skillLinks,
+    "",
+    "## Elsewhere",
+    "",
+    ...elsewhere,
+    "- [Runtime](https://www.runtime.school/): Interactive SQL and Python lessons in the browser.",
+    "",
+  ].join("\n");
+
+  return new Response(body, {
+    headers: {
+      "Content-Type": "text/plain; charset=utf-8",
+      "Cache-Control": "public, max-age=3600",
+    },
+  });
+}
