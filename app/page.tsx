@@ -6,6 +6,8 @@ import FollowGrid from "@/components/FollowGrid";
 import SkillCard from "@/components/SkillCard";
 import RuntimeSchool from "@/components/RuntimeSchool";
 import { packs } from "@/content/packs";
+import { description as ragDescription } from "@/app/guides/how-rag-answers/share";
+import { description as peopleDescription } from "@/app/guides/what-people-told-ai/share";
 import { getLatestArticles, getLatestVideos, shortDate } from "@/lib/feeds";
 import { getSkills } from "@/lib/skills";
 
@@ -27,6 +29,44 @@ export default async function Home() {
           <h2>Guides</h2>
         </div>
         <div className="packs">
+        <Link className="pack" href="/guides/how-rag-answers">
+          <div className="l">
+            <h3>
+              How RAG answers
+              <br />
+              <span>from your documents.</span>
+            </h3>
+            <p>{ragDescription}</p>
+            <span className="btn">Open the guide →</span>
+          </div>
+          <div className="r">
+            <div><img src="/guides/how-rag-answers/logos/huggingface.svg" alt="" /></div>
+            <div><img src="/guides/how-rag-answers/logos/python.svg" alt="" /></div>
+            <div><img src="/guides/how-rag-answers/logos/postgresql.svg" alt="" /></div>
+            <div><img src="/guides/how-rag-answers/logos/arxiv.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/github.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/vscode.svg" alt="" /></div>
+          </div>
+        </Link>
+        <Link className="pack" href="/guides/what-people-told-ai">
+          <div className="l">
+            <h3>
+              What half a million people
+              <br />
+              <span>told AI.</span>
+            </h3>
+            <p>{peopleDescription}</p>
+            <span className="btn">Open the guide →</span>
+          </div>
+          <div className="r">
+            <div><img src="/guides/what-people-told-ai/logos/anthropic.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/claude.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/duckdb.svg" alt="" /></div>
+            <div><img src="/guides/what-people-told-ai/logos/python.svg" alt="" /></div>
+            <div><img src="/guides/what-people-told-ai/logos/parquet.svg" alt="" /></div>
+            <div><img src="/guides/what-people-told-ai/logos/creativecommons.svg" alt="" /></div>
+          </div>
+        </Link>
         <Link className="pack" href="/guides/ai-tools-pyramid">
           <div className="l">
             <h3>
@@ -46,7 +86,7 @@ export default async function Home() {
             <div><img src="/guides/ai-tools-pyramid/logos/t/vercel.svg" alt="" /></div>
           </div>
         </Link>
-        <Link className="pack shot" href="/guides/gpt-6-3-astra">
+        <Link className="pack quad" href="/guides/gpt-6-3-astra">
           <div className="l">
             <h3>
               GPT-6.3 Astra
@@ -57,7 +97,10 @@ export default async function Home() {
             <span className="btn">Open the guide →</span>
           </div>
           <div className="r">
-            <img src="/guides/gpt-6-3-astra/img/hero.jpg" alt="" />
+            <div><img src="/guides/ai-tools-pyramid/logos/t/chatgpt.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/codex.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/claude.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/gemini.svg" alt="" /></div>
           </div>
         </Link>
         </div>
