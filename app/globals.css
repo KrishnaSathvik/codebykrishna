@@ -48,7 +48,6 @@ h2, .pt { font-size: clamp(26px, 3.4vw, 36px); letter-spacing: -0.03em; line-hei
 .pack .btn { margin-top: 22px; }
 .pack:hover .btn { transform: translateX(3px); }
 .pack .r { background: var(--bg); margin: 14px; border-radius: 22px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 18px; align-content: center; }
-.pack.quad .r { grid-template-columns: repeat(2, 1fr); }
 .pack .r div { background: var(--soft); border-radius: 16px; aspect-ratio: 1; display: grid; place-items: center; }
 .pack .r img { width: 52%; height: 52%; object-fit: contain; border-radius: 10px; }
 .packs { display: grid; gap: 18px; }

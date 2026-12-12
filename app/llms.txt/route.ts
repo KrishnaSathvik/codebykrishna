@@ -2,6 +2,7 @@ import { packs } from "@/content/packs";
 import { getSkills } from "@/lib/skills";
 import { description as pyramidDescription, title as pyramidTitle } from "@/app/guides/ai-tools-pyramid/share";
 import { description as astraDescription, title as astraTitle } from "@/app/guides/gpt-6-3-astra/share";
+import { description as samePromptDescription, title as samePromptTitle } from "@/app/guides/three-ais-same-prompt/share";
 import { description as ragDescription, title as ragTitle } from "@/app/guides/how-rag-answers/share";
 import { description as peopleDescription, title as peopleTitle } from "@/app/guides/what-people-told-ai/share";
 import { promptsIndex, skillSearchMeta, skillsIndex } from "@/lib/search";
@@ -13,6 +14,7 @@ function link(title: string, path: string, note: string) {
 
 export function GET() {
   const guides = [
+    link(samePromptTitle, "/guides/three-ais-same-prompt", samePromptDescription),
     link(ragTitle, "/guides/how-rag-answers", ragDescription),
     link(peopleTitle, "/guides/what-people-told-ai", peopleDescription),
     link(

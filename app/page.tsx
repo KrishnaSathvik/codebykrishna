@@ -6,6 +6,8 @@ import FollowGrid from "@/components/FollowGrid";
 import SkillCard from "@/components/SkillCard";
 import RuntimeSchool from "@/components/RuntimeSchool";
 import { packs } from "@/content/packs";
+import { description as astraDescription } from "@/app/guides/gpt-6-3-astra/share";
+import { description as samePromptDescription } from "@/app/guides/three-ais-same-prompt/share";
 import { description as ragDescription } from "@/app/guides/how-rag-answers/share";
 import { description as peopleDescription } from "@/app/guides/what-people-told-ai/share";
 import { getLatestArticles, getLatestVideos, shortDate } from "@/lib/feeds";
@@ -29,6 +31,22 @@ export default async function Home() {
           <h2>Guides</h2>
         </div>
         <div className="packs">
+        <Link className="pack" href="/guides/three-ais-same-prompt">
+          <div className="l">
+            <h3>
+              Which AI built
+              <br />
+              <span>the better website.</span>
+            </h3>
+            <p>{samePromptDescription}</p>
+            <span className="btn">Open the guide →</span>
+          </div>
+          <div className="r">
+            <div><img src="/guides/ai-tools-pyramid/logos/t/claude.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/chatgpt.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/gemini.svg" alt="" /></div>
+          </div>
+        </Link>
         <Link className="pack" href="/guides/how-rag-answers">
           <div className="l">
             <h3>
@@ -86,19 +104,18 @@ export default async function Home() {
             <div><img src="/guides/ai-tools-pyramid/logos/t/vercel.svg" alt="" /></div>
           </div>
         </Link>
-        <Link className="pack quad" href="/guides/gpt-6-3-astra">
+        <Link className="pack" href="/guides/gpt-6-3-astra">
           <div className="l">
             <h3>
               GPT-6.3 Astra
               <br />
               <span>can watch and listen.</span>
             </h3>
-            <p>One request can also keep working for hours. How it compares with Claude and Gemini, and what you pay to use it.</p>
+            <p>{astraDescription}</p>
             <span className="btn">Open the guide →</span>
           </div>
           <div className="r">
             <div><img src="/guides/ai-tools-pyramid/logos/t/chatgpt.svg" alt="" /></div>
-            <div><img src="/guides/ai-tools-pyramid/logos/t/codex.svg" alt="" /></div>
             <div><img src="/guides/ai-tools-pyramid/logos/t/claude.svg" alt="" /></div>
             <div><img src="/guides/ai-tools-pyramid/logos/t/gemini.svg" alt="" /></div>
           </div>
