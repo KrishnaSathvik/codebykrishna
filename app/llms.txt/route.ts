@@ -1,5 +1,6 @@
 import { packs } from "@/content/packs";
 import { getSkills } from "@/lib/skills";
+import { description as agentsDescription, title as agentsTitle } from "@/app/guides/how-ai-agents-plan/share";
 import { description as pyramidDescription, title as pyramidTitle } from "@/app/guides/ai-tools-pyramid/share";
 import { description as astraDescription, title as astraTitle } from "@/app/guides/gpt-6-3-astra/share";
 import { description as samePromptDescription, title as samePromptTitle } from "@/app/guides/three-ais-same-prompt/share";
@@ -14,6 +15,7 @@ function link(title: string, path: string, note: string) {
 
 export function GET() {
   const guides = [
+    link(agentsTitle, "/guides/how-ai-agents-plan", agentsDescription),
     link(samePromptTitle, "/guides/three-ais-same-prompt", samePromptDescription),
     link(ragTitle, "/guides/how-rag-answers", ragDescription),
     link(peopleTitle, "/guides/what-people-told-ai", peopleDescription),
