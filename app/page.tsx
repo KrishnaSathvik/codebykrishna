@@ -6,6 +6,7 @@ import FollowGrid from "@/components/FollowGrid";
 import SkillCard from "@/components/SkillCard";
 import RuntimeSchool from "@/components/RuntimeSchool";
 import { packs } from "@/content/packs";
+import { description as builtDescription } from "@/app/guides/what-people-built/share";
 import { description as skipDescription } from "@/app/guides/how-agents-skip-reasoning/share";
 import { description as agentsDescription } from "@/app/guides/how-ai-agents-plan/share";
 import { description as astraDescription } from "@/app/guides/gpt-6-3-astra/share";
@@ -33,6 +34,22 @@ export default async function Home() {
           <h2>Guides</h2>
         </div>
         <div className="packs">
+        <Link className="pack" href="/guides/what-people-built">
+          <div className="l">
+            <h3>
+              What people built
+              <br />
+              <span>with GPT-6.3 Astra.</span>
+            </h3>
+            <p>{builtDescription}</p>
+            <span className="btn">Open the guide →</span>
+          </div>
+          <div className="r">
+            <div><img src="/guides/ai-tools-pyramid/logos/t/chatgpt.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/github.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/copilot.svg" alt="" /></div>
+          </div>
+        </Link>
         <Link className="pack" href="/guides/how-agents-skip-reasoning">
           <div className="l">
             <h3>
