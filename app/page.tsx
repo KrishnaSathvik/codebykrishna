@@ -6,6 +6,7 @@ import FollowGrid from "@/components/FollowGrid";
 import SkillCard from "@/components/SkillCard";
 import RuntimeSchool from "@/components/RuntimeSchool";
 import { packs } from "@/content/packs";
+import { description as skipDescription } from "@/app/guides/how-agents-skip-reasoning/share";
 import { description as agentsDescription } from "@/app/guides/how-ai-agents-plan/share";
 import { description as astraDescription } from "@/app/guides/gpt-6-3-astra/share";
 import { description as samePromptDescription } from "@/app/guides/three-ais-same-prompt/share";
@@ -32,6 +33,22 @@ export default async function Home() {
           <h2>Guides</h2>
         </div>
         <div className="packs">
+        <Link className="pack" href="/guides/how-agents-skip-reasoning">
+          <div className="l">
+            <h3>
+              How agents skip
+              <br />
+              <span>reasoning twice.</span>
+            </h3>
+            <p>{skipDescription}</p>
+            <span className="btn">Open the guide →</span>
+          </div>
+          <div className="r">
+            <div><img src="/guides/how-rag-answers/logos/arxiv.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/github.svg" alt="" /></div>
+            <div><img src="/guides/how-rag-answers/logos/python.svg" alt="" /></div>
+          </div>
+        </Link>
         <Link className="pack" href="/guides/how-ai-agents-plan">
           <div className="l">
             <h3>

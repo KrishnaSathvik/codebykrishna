@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: u("/"), changeFrequency: "daily", priority: 1 },
     { url: u("/prompts"), changeFrequency: "weekly", priority: 0.8 },
+    { url: u("/guides/how-agents-skip-reasoning"), lastModified: "2026-12-14", changeFrequency: "monthly", priority: 0.8 },
     { url: u("/guides/how-ai-agents-plan"), lastModified: "2026-12-13", changeFrequency: "monthly", priority: 0.8 },
     { url: u("/guides/three-ais-same-prompt"), lastModified: "2026-12-12", changeFrequency: "monthly", priority: 0.8 },
     { url: u("/guides/how-rag-answers"), lastModified: "2026-12-11", changeFrequency: "monthly", priority: 0.8 },

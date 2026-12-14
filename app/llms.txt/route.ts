@@ -1,5 +1,6 @@
 import { packs } from "@/content/packs";
 import { getSkills } from "@/lib/skills";
+import { description as skipDescription, title as skipTitle } from "@/app/guides/how-agents-skip-reasoning/share";
 import { description as agentsDescription, title as agentsTitle } from "@/app/guides/how-ai-agents-plan/share";
 import { description as pyramidDescription, title as pyramidTitle } from "@/app/guides/ai-tools-pyramid/share";
 import { description as astraDescription, title as astraTitle } from "@/app/guides/gpt-6-3-astra/share";
@@ -15,6 +16,7 @@ function link(title: string, path: string, note: string) {
 
 export function GET() {
   const guides = [
+    link(skipTitle, "/guides/how-agents-skip-reasoning", skipDescription),
     link(agentsTitle, "/guides/how-ai-agents-plan", agentsDescription),
     link(samePromptTitle, "/guides/three-ais-same-prompt", samePromptDescription),
     link(ragTitle, "/guides/how-rag-answers", ragDescription),
