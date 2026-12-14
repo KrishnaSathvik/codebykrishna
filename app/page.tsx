@@ -6,6 +6,7 @@ import FollowGrid from "@/components/FollowGrid";
 import SkillCard from "@/components/SkillCard";
 import RuntimeSchool from "@/components/RuntimeSchool";
 import { packs } from "@/content/packs";
+import { description as macDescription } from "@/app/guides/chatgpt-can-use-your-mac/share";
 import { description as builtDescription } from "@/app/guides/what-people-built/share";
 import { description as skipDescription } from "@/app/guides/how-agents-skip-reasoning/share";
 import { description as agentsDescription } from "@/app/guides/how-ai-agents-plan/share";
@@ -34,6 +35,22 @@ export default async function Home() {
           <h2>Guides</h2>
         </div>
         <div className="packs">
+        <Link className="pack" href="/guides/chatgpt-can-use-your-mac">
+          <div className="l">
+            <h3>
+              ChatGPT can now
+              <br />
+              <span>use your Mac.</span>
+            </h3>
+            <p>{macDescription}</p>
+            <span className="btn">Open the guide →</span>
+          </div>
+          <div className="r">
+            <div><img src="/guides/ai-tools-pyramid/logos/t/chatgpt.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/codex.svg" alt="" /></div>
+            <div><img src="/guides/chatgpt-can-use-your-mac/skydive.png" alt="" /></div>
+          </div>
+        </Link>
         <Link className="pack" href="/guides/what-people-built">
           <div className="l">
             <h3>

@@ -1,5 +1,6 @@
 import { packs } from "@/content/packs";
 import { getSkills } from "@/lib/skills";
+import { description as macDescription, title as macTitle } from "@/app/guides/chatgpt-can-use-your-mac/share";
 import { description as builtDescription, title as builtTitle } from "@/app/guides/what-people-built/share";
 import { description as skipDescription, title as skipTitle } from "@/app/guides/how-agents-skip-reasoning/share";
 import { description as agentsDescription, title as agentsTitle } from "@/app/guides/how-ai-agents-plan/share";
@@ -17,6 +18,7 @@ function link(title: string, path: string, note: string) {
 
 export function GET() {
   const guides = [
+    link(macTitle, "/guides/chatgpt-can-use-your-mac", macDescription),
     link(builtTitle, "/guides/what-people-built", builtDescription),
     link(skipTitle, "/guides/how-agents-skip-reasoning", skipDescription),
     link(agentsTitle, "/guides/how-ai-agents-plan", agentsDescription),
