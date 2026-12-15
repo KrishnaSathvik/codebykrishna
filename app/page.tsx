@@ -47,7 +47,7 @@ export default async function Home() {
           </div>
           <div className="r">
             <div><img src="/guides/ai-tools-pyramid/logos/t/chatgpt.svg" alt="" /></div>
-            <div><img src="/guides/ai-tools-pyramid/logos/t/codex.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/codex.png" alt="" /></div>
             <div><img src="/guides/chatgpt-can-use-your-mac/skydive.png" alt="" /></div>
           </div>
         </Link>
@@ -169,7 +169,7 @@ export default async function Home() {
             <div><img src="/guides/ai-tools-pyramid/logos/t/gemini.svg" alt="" /></div>
             <div><img src="/guides/ai-tools-pyramid/logos/t/cursor.svg" alt="" /></div>
             <div><img src="/guides/ai-tools-pyramid/logos/t/supabase.svg" alt="" /></div>
-            <div><img src="/guides/ai-tools-pyramid/logos/t/vercel.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/vercel.png" alt="" /></div>
           </div>
         </Link>
         <Link className="pack" href="/guides/gpt-6-3-astra">
