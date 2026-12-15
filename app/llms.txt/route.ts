@@ -1,4 +1,5 @@
 import { packs } from "@/content/packs";
+import { description as csDescription, href as csHref, title as csTitle } from "@/content/cs329a";
 import { getSkills } from "@/lib/skills";
 import { description as macDescription, title as macTitle } from "@/app/guides/chatgpt-can-use-your-mac/share";
 import { description as builtDescription, title as builtTitle } from "@/app/guides/what-people-built/share";
@@ -75,6 +76,10 @@ export function GET() {
     "",
     ...elsewhere,
     "- [Runtime](https://www.runtime.school/): Interactive SQL and Python lessons in the browser.",
+    "",
+    "## Study guide · CS329A",
+    "",
+    `- [${csTitle}](${csHref}): ${csDescription}`,
     "",
   ].join("\n");
 

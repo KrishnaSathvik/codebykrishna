@@ -5,6 +5,7 @@ import VideoCard from "@/components/VideoCard";
 import FollowGrid from "@/components/FollowGrid";
 import SkillCard from "@/components/SkillCard";
 import RuntimeSchool from "@/components/RuntimeSchool";
+import Cs329aStudy from "@/components/Cs329aStudy";
 import { packs } from "@/content/packs";
 import { description as macDescription } from "@/app/guides/chatgpt-can-use-your-mac/share";
 import { description as builtDescription } from "@/app/guides/what-people-built/share";
@@ -214,6 +215,7 @@ export default async function Home() {
       )}
 
       <RuntimeSchool />
+      <Cs329aStudy />
 
       {first && (
         <section className="sec">
