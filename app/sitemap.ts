@@ -8,6 +8,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: u("/"), changeFrequency: "daily", priority: 1 },
     { url: u("/prompts"), changeFrequency: "weekly", priority: 0.8 },
+    { url: u("/guides/sql-window-functions"), lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
+    { url: u("/guides/gemini-helium"), lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
+    { url: u("/guides/chatgpt-codex-shared-limit"), lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
     { url: u("/guides/chatgpt-can-use-your-mac"), lastModified: "2026-12-14", changeFrequency: "monthly", priority: 0.8 },
     { url: u("/guides/what-people-built"), lastModified: "2026-12-14", changeFrequency: "monthly", priority: 0.8 },
     { url: u("/guides/how-agents-skip-reasoning"), lastModified: "2026-12-14", changeFrequency: "monthly", priority: 0.8 },

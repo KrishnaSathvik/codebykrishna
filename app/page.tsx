@@ -7,6 +7,9 @@ import SkillCard from "@/components/SkillCard";
 import RuntimeSchool from "@/components/RuntimeSchool";
 import Cs329aStudy from "@/components/Cs329aStudy";
 import { packs } from "@/content/packs";
+import { description as sqlDescription } from "@/app/guides/sql-window-functions/share";
+import { description as heliumDescription } from "@/app/guides/gemini-helium/share";
+import { description as limitDescription } from "@/app/guides/chatgpt-codex-shared-limit/share";
 import { description as macDescription } from "@/app/guides/chatgpt-can-use-your-mac/share";
 import { description as builtDescription } from "@/app/guides/what-people-built/share";
 import { description as skipDescription } from "@/app/guides/how-agents-skip-reasoning/share";
@@ -36,6 +39,54 @@ export default async function Home() {
           <h2>Guides</h2>
         </div>
         <div className="packs">
+        <Link className="pack" href="/guides/sql-window-functions">
+          <div className="l">
+            <h3>
+              How SQL window functions
+              <br />
+              <span>work on real data.</span>
+            </h3>
+            <p>{sqlDescription}</p>
+            <span className="btn">Open the guide →</span>
+          </div>
+          <div className="r">
+            <div><img src="/guides/how-rag-answers/logos/postgresql.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/duckdb.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/snowflake.svg" alt="" /></div>
+          </div>
+        </Link>
+        <Link className="pack" href="/guides/gemini-helium">
+          <div className="l">
+            <h3>
+              Gemini Helium costs the same
+              <br />
+              <span>and uses fewer tokens.</span>
+            </h3>
+            <p>{heliumDescription}</p>
+            <span className="btn">Open the guide →</span>
+          </div>
+          <div className="r">
+            <div><img src="/guides/ai-tools-pyramid/logos/t/gemini.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/antigravity.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/vscode.svg" alt="" /></div>
+          </div>
+        </Link>
+        <Link className="pack" href="/guides/chatgpt-codex-shared-limit">
+          <div className="l">
+            <h3>
+              ChatGPT and Codex
+              <br />
+              <span>now share one limit.</span>
+            </h3>
+            <p>{limitDescription}</p>
+            <span className="btn">Open the guide →</span>
+          </div>
+          <div className="r">
+            <div><img src="/guides/ai-tools-pyramid/logos/t/chatgpt.svg" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/codex.png" alt="" /></div>
+            <div><img src="/guides/ai-tools-pyramid/logos/t/github.svg" alt="" /></div>
+          </div>
+        </Link>
         <Link className="pack" href="/guides/chatgpt-can-use-your-mac">
           <div className="l">
             <h3>

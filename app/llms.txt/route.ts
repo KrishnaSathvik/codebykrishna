@@ -1,6 +1,9 @@
 import { packs } from "@/content/packs";
 import { description as csDescription, href as csHref, title as csTitle } from "@/content/cs329a";
 import { getSkills } from "@/lib/skills";
+import { description as sqlDescription, title as sqlTitle } from "@/app/guides/sql-window-functions/share";
+import { description as heliumDescription, title as heliumTitle } from "@/app/guides/gemini-helium/share";
+import { description as limitDescription, title as limitTitle } from "@/app/guides/chatgpt-codex-shared-limit/share";
 import { description as macDescription, title as macTitle } from "@/app/guides/chatgpt-can-use-your-mac/share";
 import { description as builtDescription, title as builtTitle } from "@/app/guides/what-people-built/share";
 import { description as skipDescription, title as skipTitle } from "@/app/guides/how-agents-skip-reasoning/share";
@@ -19,6 +22,9 @@ function link(title: string, path: string, note: string) {
 
 export function GET() {
   const guides = [
+    link(sqlTitle, "/guides/sql-window-functions", sqlDescription),
+    link(heliumTitle, "/guides/gemini-helium", heliumDescription),
+    link(limitTitle, "/guides/chatgpt-codex-shared-limit", limitDescription),
     link(macTitle, "/guides/chatgpt-can-use-your-mac", macDescription),
     link(builtTitle, "/guides/what-people-built", builtDescription),
     link(skipTitle, "/guides/how-agents-skip-reasoning", skipDescription),
