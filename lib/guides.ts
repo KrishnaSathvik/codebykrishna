@@ -1,3 +1,4 @@
+import { added as claude56Added, description as claude56Description, title as claude56Title } from "@/app/guides/claude-opus-sonnet-5-6/share";
 import { added as voyagerAdded, description as voyagerDescription, title as voyagerTitle } from "@/app/guides/openai-voyager/share";
 import { added as sqlAdded, description as sqlDescription, title as sqlTitle } from "@/app/guides/sql-window-functions/share";
 import { added as heliumAdded, description as heliumDescription, title as heliumTitle } from "@/app/guides/gemini-helium/share";
@@ -26,6 +27,19 @@ export const HOME_GUIDE_COUNT = 3;
 
 // Newest first. Same-day order matches when each guide went up.
 export const guides: Guide[] = [
+  {
+    slug: "claude-opus-sonnet-5-6",
+    added: claude56Added,
+    title: claude56Title,
+    description: claude56Description,
+    line: "Claude Opus 5.6 and",
+    rest: "Sonnet 5.6 are out.",
+    logos: [
+      "/guides/what-people-told-ai/logos/anthropic.svg",
+      "/guides/ai-tools-pyramid/logos/t/claude.svg",
+      "/guides/ai-tools-pyramid/logos/t/claudecode.svg",
+    ],
+  },
   {
     slug: "openai-voyager",
     added: voyagerAdded,

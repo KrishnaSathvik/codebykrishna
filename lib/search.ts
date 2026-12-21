@@ -15,7 +15,7 @@ export const skillsIndex = {
 export const guidesIndex = {
   title: "Guides on AI models, tools, and how they work",
   description:
-    "Written guides on GPT-Ada, Gemini Helium, SQL window functions, RAG, AI agents, and which AI tools are worth paying for.",
+    "Written guides on Claude Opus 5.6, GPT-Ada, Gemini Helium, SQL window functions, RAG, AI agents, and which AI tools are worth paying for.",
 };
 
 const skillSearch: Record<string, { title: string; description: string }> = {
