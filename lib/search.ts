@@ -12,6 +12,12 @@ export const skillsIndex = {
     "Download a skill, unzip it into Claude Code, Cursor, or Codex, and the agent follows it. Includes UI makeover, full app builder, screenshot to UI, and UI audit.",
 };
 
+export const guidesIndex = {
+  title: "Guides on AI models, tools, and how they work",
+  description:
+    "Written guides on GPT-Ada, Gemini Helium, SQL window functions, RAG, AI agents, and which AI tools are worth paying for.",
+};
+
 const skillSearch: Record<string, { title: string; description: string }> = {
   "app-ui-makeover": {
     title: "App UI Makeover for Claude Code and Cursor",

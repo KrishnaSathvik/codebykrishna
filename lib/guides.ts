@@ -1,0 +1,211 @@
+import { added as voyagerAdded, description as voyagerDescription, title as voyagerTitle } from "@/app/guides/openai-voyager/share";
+import { added as sqlAdded, description as sqlDescription, title as sqlTitle } from "@/app/guides/sql-window-functions/share";
+import { added as heliumAdded, description as heliumDescription, title as heliumTitle } from "@/app/guides/gemini-helium/share";
+import { added as limitAdded, description as limitDescription, title as limitTitle } from "@/app/guides/chatgpt-codex-shared-limit/share";
+import { added as macAdded, description as macDescription, title as macTitle } from "@/app/guides/chatgpt-can-use-your-mac/share";
+import { added as builtAdded, description as builtDescription, title as builtTitle } from "@/app/guides/what-people-built/share";
+import { added as skipAdded, description as skipDescription, title as skipTitle } from "@/app/guides/how-agents-skip-reasoning/share";
+import { added as agentsAdded, description as agentsDescription, title as agentsTitle } from "@/app/guides/how-ai-agents-plan/share";
+import { added as samePromptAdded, description as samePromptDescription, title as samePromptTitle } from "@/app/guides/three-ais-same-prompt/share";
+import { added as ragAdded, description as ragDescription, title as ragTitle } from "@/app/guides/how-rag-answers/share";
+import { added as peopleAdded, description as peopleDescription, title as peopleTitle } from "@/app/guides/what-people-told-ai/share";
+import { added as pyramidAdded, description as pyramidDescription, title as pyramidTitle } from "@/app/guides/ai-tools-pyramid/share";
+import { added as astraAdded, description as astraDescription, title as astraTitle } from "@/app/guides/gpt-6-3-astra/share";
+
+export type Guide = {
+  slug: string;
+  added: string;
+  title: string;
+  description: string;
+  line: string;
+  rest: string;
+  logos: string[];
+};
+
+export const HOME_GUIDE_COUNT = 3;
+
+// Newest first. Same-day order matches when each guide went up.
+export const guides: Guide[] = [
+  {
+    slug: "openai-voyager",
+    added: voyagerAdded,
+    title: voyagerTitle,
+    description: voyagerDescription,
+    line: "Why you can't use",
+    rest: "GPT-Ada yet.",
+    logos: [
+      "/guides/ai-tools-pyramid/logos/t/chatgpt.svg",
+      "/guides/ai-tools-pyramid/logos/t/codex.png",
+      "/guides/ai-tools-pyramid/logos/t/github.svg",
+    ],
+  },
+  {
+    slug: "sql-window-functions",
+    added: sqlAdded,
+    title: sqlTitle,
+    description: sqlDescription,
+    line: "How SQL window functions",
+    rest: "work on real data.",
+    logos: [
+      "/guides/how-rag-answers/logos/postgresql.svg",
+      "/guides/ai-tools-pyramid/logos/t/duckdb.svg",
+      "/guides/ai-tools-pyramid/logos/t/snowflake.svg",
+    ],
+  },
+  {
+    slug: "gemini-helium",
+    added: heliumAdded,
+    title: heliumTitle,
+    description: heliumDescription,
+    line: "Gemini Helium costs the same",
+    rest: "and uses fewer tokens.",
+    logos: [
+      "/guides/ai-tools-pyramid/logos/t/gemini.svg",
+      "/guides/ai-tools-pyramid/logos/t/antigravity.svg",
+      "/guides/ai-tools-pyramid/logos/t/vscode.svg",
+    ],
+  },
+  {
+    slug: "chatgpt-codex-shared-limit",
+    added: limitAdded,
+    title: limitTitle,
+    description: limitDescription,
+    line: "ChatGPT and Codex",
+    rest: "now share one limit.",
+    logos: [
+      "/guides/ai-tools-pyramid/logos/t/chatgpt.svg",
+      "/guides/ai-tools-pyramid/logos/t/codex.png",
+      "/guides/ai-tools-pyramid/logos/t/github.svg",
+    ],
+  },
+  {
+    slug: "chatgpt-can-use-your-mac",
+    added: macAdded,
+    title: macTitle,
+    description: macDescription,
+    line: "ChatGPT can now",
+    rest: "use your Mac.",
+    logos: [
+      "/guides/ai-tools-pyramid/logos/t/chatgpt.svg",
+      "/guides/ai-tools-pyramid/logos/t/codex.png",
+      "/guides/chatgpt-can-use-your-mac/skydive.png",
+    ],
+  },
+  {
+    slug: "what-people-built",
+    added: builtAdded,
+    title: builtTitle,
+    description: builtDescription,
+    line: "What people built",
+    rest: "with GPT-6.3 Astra.",
+    logos: [
+      "/guides/ai-tools-pyramid/logos/t/chatgpt.svg",
+      "/guides/ai-tools-pyramid/logos/t/github.svg",
+      "/guides/ai-tools-pyramid/logos/t/copilot.svg",
+    ],
+  },
+  {
+    slug: "how-agents-skip-reasoning",
+    added: skipAdded,
+    title: skipTitle,
+    description: skipDescription,
+    line: "How agents skip",
+    rest: "reasoning twice.",
+    logos: [
+      "/guides/how-rag-answers/logos/arxiv.svg",
+      "/guides/ai-tools-pyramid/logos/t/github.svg",
+      "/guides/how-rag-answers/logos/python.svg",
+    ],
+  },
+  {
+    slug: "how-ai-agents-plan",
+    added: agentsAdded,
+    title: agentsTitle,
+    description: agentsDescription,
+    line: "How AI agents plan",
+    rest: "and check their work.",
+    logos: [
+      "/guides/what-people-told-ai/logos/anthropic.svg",
+      "/guides/how-rag-answers/logos/arxiv.svg",
+      "/guides/ai-tools-pyramid/logos/t/chatgpt.svg",
+    ],
+  },
+  {
+    slug: "three-ais-same-prompt",
+    added: samePromptAdded,
+    title: samePromptTitle,
+    description: samePromptDescription,
+    line: "Which AI built",
+    rest: "the better website.",
+    logos: [
+      "/guides/ai-tools-pyramid/logos/t/claude.svg",
+      "/guides/ai-tools-pyramid/logos/t/chatgpt.svg",
+      "/guides/ai-tools-pyramid/logos/t/gemini.svg",
+    ],
+  },
+  {
+    slug: "how-rag-answers",
+    added: ragAdded,
+    title: ragTitle,
+    description: ragDescription,
+    line: "How RAG answers",
+    rest: "from your documents.",
+    logos: [
+      "/guides/how-rag-answers/logos/huggingface.svg",
+      "/guides/how-rag-answers/logos/python.svg",
+      "/guides/how-rag-answers/logos/postgresql.svg",
+      "/guides/how-rag-answers/logos/arxiv.svg",
+      "/guides/ai-tools-pyramid/logos/t/github.svg",
+      "/guides/ai-tools-pyramid/logos/t/vscode.svg",
+    ],
+  },
+  {
+    slug: "what-people-told-ai",
+    added: peopleAdded,
+    title: peopleTitle,
+    description: peopleDescription,
+    line: "What half a million people",
+    rest: "told AI.",
+    logos: [
+      "/guides/what-people-told-ai/logos/anthropic.svg",
+      "/guides/ai-tools-pyramid/logos/t/claude.svg",
+      "/guides/ai-tools-pyramid/logos/t/duckdb.svg",
+      "/guides/what-people-told-ai/logos/python.svg",
+      "/guides/what-people-told-ai/logos/parquet.svg",
+      "/guides/what-people-told-ai/logos/creativecommons.svg",
+    ],
+  },
+  {
+    slug: "ai-tools-pyramid",
+    added: pyramidAdded,
+    title: pyramidTitle,
+    description: pyramidDescription,
+    line: "Which AI tools",
+    rest: "are worth paying for.",
+    logos: [
+      "/guides/ai-tools-pyramid/logos/t/claude.svg",
+      "/guides/ai-tools-pyramid/logos/t/chatgpt.svg",
+      "/guides/ai-tools-pyramid/logos/t/gemini.svg",
+      "/guides/ai-tools-pyramid/logos/t/cursor.svg",
+      "/guides/ai-tools-pyramid/logos/t/supabase.svg",
+      "/guides/ai-tools-pyramid/logos/t/vercel.png",
+    ],
+  },
+  {
+    slug: "gpt-6-3-astra",
+    added: astraAdded,
+    title: astraTitle,
+    description: astraDescription,
+    line: "GPT-6.3 Astra",
+    rest: "can watch and listen.",
+    logos: [
+      "/guides/ai-tools-pyramid/logos/t/chatgpt.svg",
+      "/guides/ai-tools-pyramid/logos/t/claude.svg",
+      "/guides/ai-tools-pyramid/logos/t/gemini.svg",
+    ],
+  },
+];
+
+export function homeGuides() {
+  return guides.slice(0, HOME_GUIDE_COUNT);
+}
