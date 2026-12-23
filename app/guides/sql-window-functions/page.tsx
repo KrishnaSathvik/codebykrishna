@@ -25,7 +25,7 @@ export default function Page() {
           image: "/guides/sql-window-functions/img/playground.jpg",
         })}
       />
-      <Link className="back" href="/">← Back</Link>
+      <Link className="back" href="/guides">← Back</Link>
       <WindowFunctionsGuide />
     </>
   );

@@ -25,7 +25,7 @@ export default function AstraGuidePage() {
           image: "/guides/gpt-6-3-astra/img/hero.jpg",
         })}
       />
-      <Link className="back" href="/">← Back</Link>
+      <Link className="back" href="/guides">← Back</Link>
       <AstraGuide />
     </>
   );

@@ -25,7 +25,7 @@ export default function Page() {
           image: "/guides/chatgpt-codex-shared-limit/img/plus.jpg",
         })}
       />
-      <Link className="back" href="/">← Back</Link>
+      <Link className="back" href="/guides">← Back</Link>
       <SharedLimitGuide />
     </>
   );

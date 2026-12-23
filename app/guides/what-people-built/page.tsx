@@ -25,7 +25,7 @@ export default function Page() {
           image: "/guides/what-people-built/img/cabin_3d.jpg",
         })}
       />
-      <Link className="back" href="/">← Back</Link>
+      <Link className="back" href="/guides">← Back</Link>
       <AstraBuildsGuide />
     </>
   );

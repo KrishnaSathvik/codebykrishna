@@ -25,7 +25,7 @@ export default function Page() {
           image: "/guides/how-ai-agents-plan/img/agent.png",
         })}
       />
-      <Link className="back" href="/">← Back</Link>
+      <Link className="back" href="/guides">← Back</Link>
       <AgentPatternsGuide />
     </>
   );

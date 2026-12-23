@@ -25,7 +25,7 @@ export default function Page() {
           image: "/guides/openai-voyager/img/hero.jpg",
         })}
       />
-      <Link className="back" href="/">← Back</Link>
+      <Link className="back" href="/guides">← Back</Link>
       <VoyagerGuide />
     </>
   );

@@ -25,7 +25,7 @@ export default function PyramidGuidePage() {
           image: "/guides/ai-tools-pyramid/img/chatgpt.jpg",
         })}
       />
-      <Link className="back" href="/">← Back</Link>
+      <Link className="back" href="/guides">← Back</Link>
       <PyramidGuide />
     </>
   );

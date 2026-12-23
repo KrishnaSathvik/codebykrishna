@@ -25,7 +25,7 @@ export default function Page() {
           image: "/guides/claude-opus-sonnet-5-6/img/hero.jpg",
         })}
       />
-      <Link className="back" href="/">← Back</Link>
+      <Link className="back" href="/guides">← Back</Link>
       <Claude56Guide />
     </>
   );

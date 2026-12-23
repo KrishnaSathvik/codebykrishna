@@ -25,7 +25,7 @@ export default function Page() {
           image: "/guides/ai-portfolio-projects/img/mcp_intro.jpg",
         })}
       />
-      <Link className="back" href="/">← Back</Link>
+      <Link className="back" href="/guides">← Back</Link>
       <PortfolioProjectsGuide />
     </>
   );

@@ -25,7 +25,7 @@ export default function Page() {
           image: "/guides/three-ais-same-prompt/img/f_home.jpg",
         })}
       />
-      <Link className="back" href="/">← Back</Link>
+      <Link className="back" href="/guides">← Back</Link>
       <SamePromptGuide />
     </>
   );
