@@ -1,3 +1,4 @@
+import { added as claudeBuildsAdded, description as claudeBuildsDescription, title as claudeBuildsTitle } from "@/app/guides/what-people-built-claude-5-6/share";
 import { added as portfolioAdded, description as portfolioDescription, title as portfolioTitle } from "@/app/guides/ai-portfolio-projects/share";
 import { added as claude56Added, description as claude56Description, title as claude56Title } from "@/app/guides/claude-opus-sonnet-5-6/share";
 import { added as voyagerAdded, description as voyagerDescription, title as voyagerTitle } from "@/app/guides/openai-voyager/share";
@@ -28,6 +29,19 @@ export const HOME_GUIDE_COUNT = 3;
 
 // Newest first. Same-day order matches when each guide went up.
 export const guides: Guide[] = [
+  {
+    slug: "what-people-built-claude-5-6",
+    added: claudeBuildsAdded,
+    title: claudeBuildsTitle,
+    description: claudeBuildsDescription,
+    line: "What people built",
+    rest: "with Claude 5.6.",
+    logos: [
+      "/guides/what-people-told-ai/logos/anthropic.svg",
+      "/guides/ai-tools-pyramid/logos/t/claude.svg",
+      "/guides/ai-tools-pyramid/logos/t/claudecode.svg",
+    ],
+  },
   {
     slug: "ai-portfolio-projects",
     added: portfolioAdded,
