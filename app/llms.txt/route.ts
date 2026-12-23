@@ -1,3 +1,6 @@
+import { description as weddingDescription, title as weddingTitle } from "@/app/guides/openai-agents-wedding/share";
+import { description as chatgptDataDescription, title as chatgptDataTitle } from "@/app/guides/how-chatgpt-stores-data/share";
+import { description as aiYearDescription, title as aiYearTitle } from "@/app/guides/ai-in-2026/share";
 import { description as claudeBuildsDescription, title as claudeBuildsTitle } from "@/app/guides/what-people-built-claude-5-6/share";
 import { packs } from "@/content/packs";
 import { description as csDescription, href as csHref, title as csTitle } from "@/content/cs329a";
@@ -11,11 +14,19 @@ function link(title: string, path: string, note: string) {
 }
 
 export function GET() {
-  const guideLinks = guides.map((g) =>
-    g.slug === "what-people-built-claude-5-6"
-      ? link(claudeBuildsTitle, `/guides/${g.slug}`, claudeBuildsDescription)
-      : link(g.title, `/guides/${g.slug}`, g.description),
-  );
+  const guideShare: Record<string, { title: string; description: string }> = {
+    "openai-agents-wedding": { title: weddingTitle, description: weddingDescription },
+    "how-chatgpt-stores-data": { title: chatgptDataTitle, description: chatgptDataDescription },
+    "ai-in-2026": { title: aiYearTitle, description: aiYearDescription },
+    "what-people-built-claude-5-6": { title: claudeBuildsTitle, description: claudeBuildsDescription },
+  };
+
+  const guideLinks = guides.map((g) => {
+    const share = guideShare[g.slug];
+    return share
+      ? link(share.title, `/guides/${g.slug}`, share.description)
+      : link(g.title, `/guides/${g.slug}`, g.description);
+  });
 
   const packLinks = [...packs]
     .sort((a, b) => b.published.localeCompare(a.published))

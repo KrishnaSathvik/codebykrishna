@@ -1,3 +1,6 @@
+import { added as weddingAdded, description as weddingDescription, title as weddingTitle } from "@/app/guides/openai-agents-wedding/share";
+import { added as chatgptDataAdded, description as chatgptDataDescription, title as chatgptDataTitle } from "@/app/guides/how-chatgpt-stores-data/share";
+import { added as aiYearAdded, description as aiYearDescription, title as aiYearTitle } from "@/app/guides/ai-in-2026/share";
 import { added as claudeBuildsAdded, description as claudeBuildsDescription, title as claudeBuildsTitle } from "@/app/guides/what-people-built-claude-5-6/share";
 import { added as portfolioAdded, description as portfolioDescription, title as portfolioTitle } from "@/app/guides/ai-portfolio-projects/share";
 import { added as claude56Added, description as claude56Description, title as claude56Title } from "@/app/guides/claude-opus-sonnet-5-6/share";
@@ -29,6 +32,45 @@ export const HOME_GUIDE_COUNT = 3;
 
 // Newest first. Same-day order matches when each guide went up.
 export const guides: Guide[] = [
+  {
+    slug: "ai-in-2026",
+    added: aiYearAdded,
+    title: aiYearTitle,
+    description: aiYearDescription,
+    line: "What happened in AI",
+    rest: "in 2026.",
+    logos: [
+      "/guides/ai-tools-pyramid/logos/t/chatgpt.svg",
+      "/guides/ai-tools-pyramid/logos/t/claude.svg",
+      "/guides/ai-tools-pyramid/logos/t/gemini.svg",
+    ],
+  },
+  {
+    slug: "openai-agents-wedding",
+    added: weddingAdded,
+    title: weddingTitle,
+    description: weddingDescription,
+    line: "What happened when OpenAI's",
+    rest: "agents held a wedding.",
+    logos: [
+      "/guides/ai-tools-pyramid/logos/t/chatgpt.svg",
+      "/guides/ai-tools-pyramid/logos/t/codex.png",
+      "/guides/ai-tools-pyramid/logos/t/github.svg",
+    ],
+  },
+  {
+    slug: "how-chatgpt-stores-data",
+    added: chatgptDataAdded,
+    title: chatgptDataTitle,
+    description: chatgptDataDescription,
+    line: "How ChatGPT stores data",
+    rest: "for 1 billion people.",
+    logos: [
+      "/guides/ai-tools-pyramid/logos/t/chatgpt.svg",
+      "/guides/how-rag-answers/logos/postgresql.svg",
+      "/guides/how-rag-answers/logos/python.svg",
+    ],
+  },
   {
     slug: "what-people-built-claude-5-6",
     added: claudeBuildsAdded,
