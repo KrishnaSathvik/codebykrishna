@@ -99,7 +99,7 @@ export default function Claude56Guide() {
         <a href="#safe">Safeguards: what gets blocked</a>
         <a href="#honest">Honesty and alignment</a>
         <a href="#api">For developers: API notes</a>
-        <a href="#roles">Use cases by role</a>
+        <a href="#roles">What I&apos;d try first, by job</a>
         <a href="#ideas">10 project ideas with starter prompts</a>
         <a href="#caveats">What to be careful about</a>
         <a href="#take">My take</a>
@@ -266,7 +266,7 @@ print(msg.content)`}</code></pre>
       </section>
 
       <section id="roles">
-        <h2><span>14</span>Use cases by role</h2>
+        <h2><span>14</span>What I&apos;d try first, by job</h2>
         <div className="tw"><table><thead><tr><th>If you are…</th><th>Try this first</th></tr></thead><tbody>
           <tr><td>Software engineer</td><td>Long refactors and bug hunts with Opus 5.6 in Claude Code. Design-vs-app QA with Sonnet 5.6.</td></tr>
           <tr><td>Data engineer</td><td>Pipeline debugging and root-cause analysis (like Klarna&apos;s replays). Turn a dataset into an animated briefing.</td></tr>

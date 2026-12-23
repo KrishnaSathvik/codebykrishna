@@ -23,7 +23,7 @@ export default function VoyagerGuide() {
         <a href="#safety">The safety ratings</a>
         <a href="#debate">The access debate</a>
         <a href="#caveats">What to be careful about</a>
-        <a href="#mean">What this means for builders</a>
+        <a href="#mean">What I&apos;d copy from this</a>
         <a href="#terms">Terms in plain English</a>
         <a href="#take">My take</a>
         <a href="#src">Sources</a>
@@ -160,11 +160,11 @@ export default function VoyagerGuide() {
       </section>
 
       <section id="mean">
-        <h2><span>13</span>What this means for builders</h2>
+        <h2><span>13</span>What I&apos;d copy from this</h2>
         <p>Most of us won&apos;t touch GPT-Ada for a while. The pattern still matters today:</p>
         <div className="qa"><i>01</i><b>Long-running agents are the product</b><p>Hours and days of agent work, many agents at once, a human steering with short messages. That&apos;s where Codex and Claude Code are heading too.</p></div>
-        <div className="qa"><i>02</i><b>Tests are the steering wheel</b><p>The JS engine climbed because there was a conformance suite to climb. If you want agents to build something big, write the checks first.</p></div>
-        <div className="qa"><i>03</i><b>Verification beats vibes</b><p>Every result here has a hard check: Spike, a test suite, a benchmark score, a simulator. That&apos;s the part to copy.</p></div>
+        <div className="qa"><i>02</i><b>Write the checks first</b><p>The JS engine climbed because there was a conformance suite to climb. If you want agents to build something big, write the checks first.</p></div>
+        <div className="qa"><i>03</i><b>Every result has a hard check</b><p>Spike, a test suite, a benchmark score, a simulator. That&apos;s the part to copy.</p></div>
         <div className="qa"><i>04</i><b>Expect trickle-down</b><p>Earlier frontier models also reached partners first and then broader plans. Plan for these capabilities reaching normal API tiers, just not on a date anyone has given.</p></div>
       </section>
 
