@@ -40,7 +40,7 @@
 .guide .note { color: var(--mut); font-size: 14.5px; margin: 0; }
 .guide .steps { padding-left: 20px; }
 .guide .steps li { margin-bottom: 10px; }
-.guide .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0; width: 100%; }
+.guide .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0; width: 100%; min-height: 0; padding: 0; border-radius: 0; background: none; font-weight: inherit; }
 .guide .pair > div { background: var(--card); border-radius: 16px; padding: 14px 16px; }
 .guide .pair > div:last-child { box-shadow: inset 0 0 0 2px var(--ink); }
 .guide .pair b { display: block; font-size: 17px; }
