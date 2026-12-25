@@ -39,8 +39,10 @@
 .guide td a { font-weight: 600; }
 .guide .shot { width: min(100%, 720px); margin: 14px auto 6px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
 .guide .shot img { width: 100%; display: block; }
-.guide .tn { display: inline-flex; align-items: center; gap: 10px; }
+.guide .tn { display: inline-flex; vertical-align: middle; align-items: center; gap: 10px; }
 .guide .tn img { width: 24px; height: 24px; object-fit: contain; background: #fff; border-radius: 6px; padding: 2px; flex-shrink: 0; }
+.guide .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; padding: 0; }
+.guide .chips li { background: var(--card); border-radius: 12px; padding: 9px 14px 9px 10px; font-size: 15.5px; }
 .guide .cap { font-size: 14px; color: var(--mut); margin: 0 0 12px; }
 .guide .shot + .cap { width: min(100%, 720px); margin: 0 auto 12px; }
 .guide .shot.small { width: min(100%, 440px); }

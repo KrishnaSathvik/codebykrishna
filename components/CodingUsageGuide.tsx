@@ -1,18 +1,21 @@
 const LOGOS = "/guides/ai-coding-usage/logos";
 
-const tools = [
-  { name: "Claude Code", logo: "claude-code.svg", shows: "Sessions, tokens, estimated cost, models" },
-  { name: "OpenAI Codex", logo: "codex.png", shows: "Sessions, tokens, estimated cost, models" },
-  { name: "Gemini CLI", logo: "gemini-cli.png", shows: "Sessions, tokens, estimated cost, models" },
-  { name: "Antigravity", logo: "antigravity.svg", shows: "Sessions, tokens, estimated cost, models. Only a session count if there's no conversation history." },
-  { name: "OpenCode", logo: "opencode.svg", shows: "Sessions, tokens, estimated cost, models" },
-  { name: "Amp", logo: "amp.svg", shows: "Sessions, tokens, estimated cost, models" },
-  { name: "Pi Agent", logo: "pi.svg", shows: "Sessions, tokens, estimated cost, models" },
-  { name: "Qwen Code", logo: "qwen-code.svg", shows: "Sessions, tokens, estimated cost, models" },
-  { name: "Kimi CLI", logo: "kimi.png", shows: "Sessions, tokens, estimated cost, models" },
+const full = [
+  { name: "Claude Code", logo: "claude-code.svg" },
+  { name: "OpenAI Codex", logo: "codex.png" },
+  { name: "Gemini CLI", logo: "gemini-cli.png" },
+  { name: "Antigravity", logo: "antigravity.svg" },
+  { name: "OpenCode", logo: "opencode.svg" },
+  { name: "Amp", logo: "amp.svg" },
+  { name: "Pi Agent", logo: "pi.svg" },
+  { name: "Qwen Code", logo: "qwen-code.svg" },
+  { name: "Kimi CLI", logo: "kimi.png" },
+];
+
+const partial = [
+  { name: "Cursor", logo: "cursor.svg", shows: "Composer sessions and activity. Cursor doesn't save tokens or cost on your computer." },
   { name: "Roo Code", logo: "roo-code.png", shows: "Tasks, tokens, and the cost Roo Code recorded" },
   { name: "Kilo Code", logo: "kilo-code.svg", shows: "Sessions, tokens, and the cost Kilo Code recorded" },
-  { name: "Cursor", logo: "cursor.svg", shows: "Composer sessions and activity. Cursor doesn't save tokens or cost on your computer." },
   { name: "Aider", logo: "aider.png", shows: "Sessions, plus the commits and lines it wrote" },
 ];
 
@@ -73,14 +76,20 @@ npx stackpulse@latest --recap --username yourhandle`}</code></pre>
 
       <section id="tools">
         <h2><span>04</span>What it can and can&apos;t see</h2>
-        <p>StackPulse reads 13 tools. It can only show what each one saves.</p>
+        <p>StackPulse reads 13 tools, and it can only show what each one saves. These nine give you sessions, tokens, estimated cost and models:</p>
+        <ul className="chips">
+          {full.map((tool) => (
+            <li key={tool.name}><span className="tn"><img src={`${LOGOS}/${tool.logo}`} alt="" />{tool.name}</span></li>
+          ))}
+        </ul>
+        <p>The other four give you less:</p>
         <div className="tw">
           <table>
             <thead>
               <tr><th>Tool</th><th>What it can show</th></tr>
             </thead>
             <tbody>
-              {tools.map((tool) => (
+              {partial.map((tool) => (
                 <tr key={tool.name}>
                   <td><span className="tn"><img src={`${LOGOS}/${tool.logo}`} alt="" />{tool.name}</span></td>
                   <td data-label="What it can show">{tool.shows}</td>
@@ -97,7 +106,7 @@ npx stackpulse@latest --recap --username yourhandle`}</code></pre>
 
       <section id="read">
         <h2><span>05</span>How to read the numbers</h2>
-        <div className="qa"><i>1</i><b>Most tokens are the model re-reading</b><p>Every time you send a message, the tool sends the whole conversation again. The part the model has already seen counts as a cache read. So 11 billion tokens doesn&apos;t mean 11 billion tokens of code.</p></div>
+        <div className="qa"><i>1</i><b>Most tokens are the model re-reading</b><p>On every step, the tool sends the whole conversation to the model again. The part the model has already seen counts as a cache read. So 11 billion tokens doesn&apos;t mean 11 billion tokens of code.</p></div>
         <p>Here&apos;s how mine split:</p>
         <div className="tw">
           <table>
@@ -113,7 +122,7 @@ npx stackpulse@latest --recap --username yourhandle`}</code></pre>
           </table>
         </div>
         <p>To see your own split, run <code>npx stackpulse@latest --details</code>.</p>
-        <div className="qa"><i>2</i><b>The cost isn&apos;t your bill</b><p>&quot;est.&quot; means it was worked out from API list prices. If you pay for Claude Max, ChatGPT Plus or Cursor, you paid your plan&apos;s price instead. &quot;rec.&quot; means the tool saved the cost itself.</p></div>
+        <div className="qa"><i>2</i><b>The cost isn&apos;t your bill</b><p>&quot;est.&quot; means it was worked out from API list prices. If you&apos;re on a subscription like Claude Max or ChatGPT Plus, you paid your plan&apos;s price instead. &quot;rec.&quot; means the tool saved the cost itself.</p></div>
         <div className="qa"><i>3</i><b>A dash isn&apos;t zero</b><p>It means the tool doesn&apos;t save that number. A model with no published price says &quot;no price&quot;, and a tool marked &quot;incomplete&quot; could only be partly read, so its real total may be higher.</p></div>
         <div className="qa"><i>4</i><b>More tokens doesn&apos;t mean more work</b><p>One long agent session on a big repo can burn through a lot of them. Active days, streaks and sessions say more about how you work.</p></div>
       </section>
@@ -121,7 +130,7 @@ npx stackpulse@latest --recap --username yourhandle`}</code></pre>
       <section id="privacy">
         <h2><span>06</span>Privacy</h2>
         <p>Everything runs on your computer. StackPulse doesn&apos;t ask for an API key, and the page it makes loads nothing from the internet when you open it. The only download is the package itself, from npm.</p>
-        <p>I&apos;ve verified it on macOS and Linux, but not on Windows yet. To read Cursor, Roo Code or Kilo Code you need Node 22.5 or newer, or the <code>sqlite3</code> command-line tool on Node 20.</p>
+        <p>It&apos;s verified on macOS and Linux, but not on Windows yet. To read Cursor, Roo Code or Kilo Code you need Node 22.5 or newer, or the <code>sqlite3</code> command-line tool on Node 20.</p>
       </section>
 
       <section id="src">
