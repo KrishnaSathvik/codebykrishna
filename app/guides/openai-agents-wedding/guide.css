@@ -41,9 +41,12 @@
 .guide .shot img { width: 100%; display: block; }
 .guide .cap { font-size: 14px; color: var(--mut); margin: 0 0 12px; }
 .guide .shot + .cap { width: min(100%, 720px); margin: 0 auto 12px; }
+.guide .shot.small { width: min(100%, 440px); }
+.guide .shot.small + .cap { width: min(100%, 440px); }
 .guide .qa { background: var(--card); border-radius: 16px; padding: 14px 18px; margin: 10px 0; }
 .guide .qa b { display: block; font-size: 17px; }
 .guide .qa p { margin: 4px 0 0; color: var(--mut); }
+.guide .qa strong { color: var(--ink); font-weight: 600; }
 .guide .qa i { font: 500 12px "Geist Mono", ui-monospace, monospace; color: var(--ac); font-style: normal; margin-right: 8px; }
 .guide .pc { background: var(--card); border-radius: 20px; padding: 18px 18px 16px; margin: 14px 0; }
 .guide .pc .tg { display: inline-block; font: 500 11.5px "Geist Mono", ui-monospace, monospace; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ac); margin-bottom: 6px; }
