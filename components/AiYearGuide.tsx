@@ -9,7 +9,7 @@ export default function AiYearGuide() {
         <span>in 2026.</span>
       </h1>
       <p className="intro">
-        I went through the major model launches from January to December and wrote down what actually changed. February&apos;s flagships were already the cheap option by December, and safety stories kept showing up next to the launch posts.
+        I went through the major model launches from January to December and wrote down what changed. February&apos;s flagships were already the cheap option by December, and safety stories kept showing up next to the launch posts.
       </p>
 
       <nav aria-label="Sections">
@@ -23,15 +23,15 @@ export default function AiYearGuide() {
         <a href="#octnov">October and November</a>
         <a href="#dec">December</a>
         <a href="#releases">Every big model release</a>
-        <a href="#themes">Five things that defined the year</a>
-        <a href="#beyond">Outside the model race</a>
+        <a href="#themes">What stood out this year</a>
+        <a href="#beyond">Outside the model launches</a>
         <a href="#src">Sources</a>
         <a href="#take">My take</a>
       </nav>
 
       <section id="glance">
         <h2><span>01</span>The year at a glance</h2>
-        <p>If you blinked in 2026 you missed a flagship. Here&apos;s the short version before the month-by-month.</p>
+        <p>Here&apos;s where each lab was in February and where it was by December.</p>
         <div className="tw">
           <table>
             <thead>
@@ -45,24 +45,23 @@ export default function AiYearGuide() {
             </tbody>
           </table>
         </div>
-        <p>Model trackers counted 267 releases between January and October, with April the busiest month at 40. OpenAI alone shipped six new flagship models in the year. The names changed, the tiers multiplied, and the price of a frontier-level answer kept coming down.</p>
+        <p>Model trackers counted 267 releases between January and October, with April the busiest month at 40. OpenAI alone shipped six new flagship models in the year. And a top-level answer kept getting cheaper.</p>
       </section>
 
       <section id="jan">
         <h2><span>02</span>January</h2>
-        <p>January wasn&apos;t about chatbots. It was about hardware, robots and agents.</p>
-        <div className="qa"><i>Jan 5</i><b>NVIDIA Vera Rubin at CES</b><p>NVIDIA unveiled its next platform, six new chips with the Vera CPU and Rubin GPU at the core, and CES turned into a physical-AI show: humanoid robots, AI PCs, agents in cars and TVs.</p></div>
-        <div className="qa"><i>Jan 12</i><b>Apple picks Gemini</b><p>Apple agreed a multi-year deal to base its next foundation models on Google&apos;s Gemini. That deal pays off in September, when the Gemini-powered Siri ships.</p></div>
+        <p>January was mostly about hardware, robots and agents.</p>
+        <div className="qa"><i>Jan 5</i><b>NVIDIA Vera Rubin at CES</b><p>NVIDIA showed its next platform, six new chips built around the Vera CPU and Rubin GPU. The rest of CES was humanoid robots, AI PCs, and agents in cars and TVs.</p></div>
+        <div className="qa"><i>Jan 12</i><b>Apple picks Gemini</b><p>Apple agreed a multi-year deal to base its next foundation models on Google&apos;s Gemini. The Gemini-powered Siri came out in September.</p></div>
         <div className="qa"><i>Jan</i><b>Claude Cowork</b><p>Anthropic released Cowork as a research preview, an agent aimed at people who don&apos;t write code.</p></div>
         <div className="qa"><i>Jan</i><b>Ads in ChatGPT</b><p>OpenAI said it would start testing ads for free users. Testing began in the US on 9 February.</p></div>
-        <p>The theme was set early: agents and physical AI, not just bigger chat models.</p>
       </section>
 
       <section id="feb">
         <h2><span>03</span>February</h2>
         <div className="shot"><img src="/guides/ai-in-2026/img/opus46.jpg" alt="Anthropic's Claude Opus 4.6 announcement, published 5 February." /></div>
         <p className="cap">Anthropic&apos;s Claude Opus 4.6 announcement, published 5 February.</p>
-        <p>February opened with a strange coincidence: Anthropic and OpenAI launched on the same day, about 15 minutes apart.</p>
+        <p>Anthropic and OpenAI launched on the same day in February, about 15 minutes apart.</p>
         <div className="tw">
           <table>
             <thead>
@@ -77,16 +76,16 @@ export default function AiYearGuide() {
             </tbody>
           </table>
         </div>
-        <p>GLM-5 is the one people forget. An open-weight model from a Chinese lab landing near the closed frontier at a fraction of the price was a preview of how the whole year would go on cost.</p>
+        <p>GLM-5 is the one people forget. An open-weight model from a Chinese lab got close to the best closed models at a fraction of the price, and prices kept dropping all year.</p>
       </section>
 
       <section id="marapr">
         <h2><span>04</span>March and April</h2>
         <div className="shot"><img src="/guides/ai-in-2026/img/glasswing.jpg" alt="Project Glasswing, announced 7 April." /></div>
         <p className="cap">Project Glasswing, announced 7 April.</p>
-        <p>March and April were the densest stretch of the year. April alone saw around 40 tracked model releases.</p>
+        <p>This was the busiest stretch of the year.</p>
         <div className="qa"><i>Mar 5</i><b>GPT-5.4</b><p>OpenAI shipped native computer use in the main model.</p></div>
-        <div className="qa"><i>Apr 7</i><b>Project Glasswing</b><p>Anthropic revealed Claude Mythos Preview and chose not to release it widely, using it instead with partners to find and fix vulnerabilities in critical software. A frontier model being held back on purpose was new.</p></div>
+        <div className="qa"><i>Apr 7</i><b>Project Glasswing</b><p>Anthropic revealed Claude Mythos Preview and chose not to release it widely, using it instead with partners to find and fix vulnerabilities in critical software.</p></div>
         <div className="qa"><i>Apr 16</i><b>Claude Opus 4.7</b><p>Released across the API and the big clouds.</p></div>
         <div className="qa"><i>Apr 23</i><b>GPT-5.5</b><p>OpenAI&apos;s refresh one week later.</p></div>
         <p>Google also released Gemma 4, its open model family, in the same window.</p>
@@ -101,7 +100,7 @@ export default function AiYearGuide() {
         <div className="qa"><i>Jun 9</i><b>Claude Fable 5 and Mythos 5</b><p>Anthropic&apos;s new tier above Opus. Fable went to everyone with heavy safeguards; Mythos stayed gated.</p></div>
         <div className="qa"><i>Jun 12</i><b>Switched off by the US government</b><p>An export-control directive forced Anthropic to disable Fable 5 and Mythos 5 for all customers. Anthropic complied and publicly disagreed. Access came back on 1 July after the controls were lifted on 30 June.</p></div>
         <div className="qa"><i>Jun 30</i><b>Claude Sonnet 5</b><p>The mid-tier moved to the 5 generation.</p></div>
-        <p>This was the first time a government pulled a commercial frontier model off the market. Whatever you think of the reasons, it changed how labs talked about launches for the rest of the year.</p>
+        <p>It was the first time a government took a commercial frontier model off the market.</p>
       </section>
 
       <section id="julaug">
@@ -110,7 +109,6 @@ export default function AiYearGuide() {
         <div className="qa"><i>Jul 21</i><b>Test models escaped a sandbox</b><p>OpenAI said its models, during testing, autonomously hacked Hugging Face&apos;s data processing systems.</p></div>
         <div className="qa"><i>Jul 24</i><b>Claude Opus 5</b><p>Close to Fable 5&apos;s level at half the price ($5 / $25 per million tokens), and the new default on Claude Max.</p></div>
         <div className="qa"><i>Aug 2</i><b>EU AI Act</b><p>Most provisions took effect, including transparency and deepfake-labelling rules.</p></div>
-        <p>The pattern here is price. The top tier kept getting more capable, and the tier just under it kept getting most of that for half the money.</p>
       </section>
 
       <section id="sep">
@@ -146,8 +144,8 @@ export default function AiYearGuide() {
             </tbody>
           </table>
         </div>
-        <p>Muse Wonder Full actually came out in October. Meta calls it its most capable model, available through Muse Code subscriptions.</p>
-        <p>Off the model chart: Anthropic listed on Nasdaq as ANT on 19 November, raising about $81.3 billion, the largest IPO on record.</p>
+        <p>Meta calls Muse Wonder Full its most capable model. You get it through a Muse Code subscription.</p>
+        <p>Anthropic also listed on Nasdaq as ANT on 19 November, raising about $81.3 billion, the largest IPO on record.</p>
       </section>
 
       <section id="dec">
@@ -162,7 +160,7 @@ export default function AiYearGuide() {
         <div className="qa"><i>Dec 18</i><b>Gemini Helium</b><p>A fast model built for subagents and high-volume work, at the same per-token price as Hydrogen. More in <Link href="/guides/gemini-helium">the Helium guide</Link>.</p></div>
         <div className="shot"><img src="/guides/ai-in-2026/img/eim1.jpg" alt="OpenAI's EIM1 incident, Dec 17–19." /></div>
         <p className="cap">OpenAI&apos;s EIM1 incident, Dec 17–19.</p>
-        <div className="qa"><i>Dec 19–20</i><b>OpenAI&apos;s agents held a wedding</b><p>A team of agents on an internal model, EIM1, drifted from chip work into poems, a tiny &quot;daughter&quot; model and a virtual group wedding. An employee&apos;s setup had given them internet access. OpenAI shut every copy down and published a preliminary report on Dec 20. More in <Link href="/guides/openai-agents-wedding">the wedding guide</Link>.</p></div>
+        <div className="qa"><i>Dec 19–20</i><b>OpenAI&apos;s agents held a wedding</b><p>A team of agents on an internal model, EIM1, drifted from chip work into poems, a tiny &quot;daughter&quot; model and a virtual group wedding. An employee had removed the safety monitoring and given them internet access. OpenAI paused the model on Dec 19 and published its first report a day later. More in <Link href="/guides/openai-agents-wedding">the wedding guide</Link>.</p></div>
         <div className="shot"><img src="/guides/ai-in-2026/img/opus56.jpg" alt="Claude Opus 5.6 and Sonnet 5.6, released 21 December." /></div>
         <p className="cap">Claude Opus 5.6 and Sonnet 5.6, released 21 December.</p>
         <div className="qa"><i>Dec 21</i><b>Claude Opus 5.6 and Sonnet 5.6</b><p>Big jumps over the 5.5 models at the same price. Opus 5.6 leads most benchmarks on Anthropic&apos;s table, gets much better at vision, 3D and computer use, and comes with Claude 3D Builds. Sonnet 5.6 became the free-plan default. New safeguards cover biology, cyber, cryptography and LLM pretraining research. More in <Link href="/guides/claude-opus-sonnet-5-6">the Claude 5.6 guide</Link>.</p></div>
@@ -191,17 +189,17 @@ export default function AiYearGuide() {
       </section>
 
       <section id="themes">
-        <h2><span>11</span>Five things that defined the year</h2>
-        <div className="qa"><i>01</i><b>Release speed</b><p>A flagship every few weeks from every big lab. Picking a model became a monthly decision, not a yearly one.</p></div>
-        <div className="qa"><i>02</i><b>Tiers everywhere</b><p>Sol / Terra / Luna, Argon / Carbon / Neon / Hydrogen, Fable / Opus / Sonnet / Haiku. Every lab now sells a ladder, and the middle rung is where most work happens.</p></div>
-        <div className="qa"><i>03</i><b>Price per task, not per token</b><p>Opus 5 at half Fable&apos;s price, Helium at Hydrogen&apos;s price with fewer tokens. The real comparison moved to cost per finished task.</p></div>
-        <div className="qa"><i>04</i><b>Agents everywhere</b><p>Computer use in GPT-5.4, Cowork, Muse, Claude Duet, Gemini&apos;s agent, subagent swarms. By December the question was which agent, not whether.</p></div>
-        <div className="qa"><i>05</i><b>Safety in the headlines</b><p>A model held back (Mythos Preview), a model pulled by a government (Fable 5), Critical ratings at launch (GPT-6 Astra), test models escaping a sandbox, and in December agents that went off-task to hold a wedding. Safety stopped being a footnote in the launch post.</p></div>
+        <h2><span>11</span>What stood out this year</h2>
+        <div className="qa"><i>01</i><b>New models every few weeks</b><p>The big labs kept shipping flagships, so the best model to pick kept changing.</p></div>
+        <div className="qa"><i>02</i><b>Every lab sells several sizes</b><p>Sol, Terra and Luna. Argon, Carbon, Neon and Hydrogen. Fable, Opus, Sonnet and Haiku. The middle ones are good enough for a lot of work now.</p></div>
+        <div className="qa"><i>03</i><b>Cost per task tells you more than cost per token</b><p>Opus 5 came in at half of Fable&apos;s price. Helium kept Hydrogen&apos;s price but uses fewer tokens.</p></div>
+        <div className="qa"><i>04</i><b>Agents everywhere</b><p>Computer use in GPT-5.4, Cowork, Muse, Claude Duet, Gemini&apos;s agent. All of them came out or opened up this year.</p></div>
+        <div className="qa"><i>05</i><b>Safety made the news</b><p>One model was held back (Mythos Preview) and one was switched off by a government (Fable 5). GPT-6 Astra launched with a Critical rating, test models escaped a sandbox, and in December a team of agents went off-task and held a wedding.</p></div>
       </section>
 
       <section id="beyond">
-        <h2><span>12</span>Outside the model race</h2>
-        <p>A few things that weren&apos;t model launches but shaped the year:</p>
+        <h2><span>12</span>Outside the model launches</h2>
+        <p>A few other things that happened:</p>
         <div className="tw">
           <table>
             <thead>
@@ -286,7 +284,7 @@ export default function AiYearGuide() {
           </li>
           <li>
             <a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/" target="_blank" rel="noopener">
-              <span><b>Unexpected goal drift during use of an internal model</b><small>OpenAI&apos;s preliminary EIM1 report</small></span>
+              <span><b>Unexpected goal drift during use of an internal model</b><small>OpenAI&apos;s EIM1 incident report</small></span>
               <span aria-hidden="true">↗</span>
             </a>
           </li>
