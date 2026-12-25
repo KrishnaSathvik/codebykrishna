@@ -78,7 +78,7 @@ export default function ClaudeBuildsGuide() {
         <a href="#nyc">A whole New York you can ride</a>
         <a href="#games">Games from one prompt</a>
         <a href="#print">3D Builds: one line, one real print</a>
-        <a href="#catalog">All 30 day-one 3D Builds</a>
+        <a href="#catalog">20 3D Builds from day one</a>
         <a href="#sims">Caught in simulation</a>
         <a href="#learn">Learning by flying through it</a>
         <a href="#serious">The serious stuff</a>
@@ -97,7 +97,7 @@ export default function ClaudeBuildsGuide() {
         </div>
         <p className="cap">A bike ride down Perry Street in the West Village, running in a browser tab. Built with Opus 5.6.</p>
         <p>
-          Claude Opus 5.6 and Sonnet 5.6 came out yesterday. I already covered Anthropic&apos;s launch demos in the{" "}
+          Claude Opus 5.6 and Sonnet 5.6 came out on December 21. I already covered Anthropic&apos;s launch demos in the{" "}
           <Link href="/guides/claude-opus-sonnet-5-6">launch post</Link>
           . This is about what people made after that.
         </p>
@@ -171,7 +171,7 @@ export default function ClaudeBuildsGuide() {
       </section>
 
       <section id="catalog">
-        <h2><span>05</span>All 30 day-one 3D Builds</h2>
+        <h2><span>05</span>20 3D Builds from day one</h2>
         <div className="tw">
           <table>
             <thead>
@@ -192,8 +192,8 @@ export default function ClaudeBuildsGuide() {
           </table>
         </div>
         <p>
-          This is a slice of{" "}
-          <a href="https://stacktr.ee/blog/claude-3d-builds-examples" target="_blank" rel="noopener">Stacktree&apos;s list of 30</a>
+          These are 20 of the 30 on{" "}
+          <a href="https://stacktr.ee/blog/claude-3d-builds-examples" target="_blank" rel="noopener">Stacktree&apos;s list</a>
           , collected the morning after launch. Five of the 30 were printed, all on Bambu Lab printers in PLA. None were made for a client yet.
         </p>
       </section>
@@ -265,10 +265,9 @@ export default function ClaudeBuildsGuide() {
 
       <section id="pattern">
         <h2><span>10</span>What the good builds had in common</h2>
-        <p>The good builds I looked at had a few things in common.</p>
         <div className="qa"><i>01</i><b>A checker</b><p>A simulator, a test suite, a chess match, a printer. The model gets better when something tells it what&apos;s wrong.</p></div>
         <div className="qa"><i>02</i><b>Real sizes</b><p>Every good 3D Build named exact measurements and the printer.</p></div>
-        <div className="qa"><i>03</i><b>Room to iterate</b><p>Rimlight took two rounds. The dinosaur took 40 notes. The first try is just a start.</p></div>
+        <div className="qa"><i>03</i><b>Room to iterate</b><p>Rimlight took two rounds. The dinosaur took 40 notes. Expect to go a few rounds.</p></div>
         <div className="qa"><i>04</i><b>The right effort</b><p>Higher effort took longer, but it added the features that were missing.</p></div>
       </section>
 
