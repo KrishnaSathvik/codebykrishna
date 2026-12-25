@@ -15,7 +15,7 @@ export default function PortfolioProjectsGuide() {
         <span>real job posts.</span>
       </h1>
       <p className="intro">
-        AI engineer job posts keep asking for agents that use tools, retrieval over real documents, and proof that the system works. This guide turns that into four projects you can build. Each one comes with a starter that runs locally, with tests that pass before you add an API key.
+        AI engineer job posts keep asking for the same three things: agents that use tools, search over real documents, and proof that it works. These four projects cover them. Each one has a starter you can run on your laptop, and the tests pass before you add an API key.
       </p>
 
       <nav aria-label="Sections">
@@ -35,7 +35,7 @@ export default function PortfolioProjectsGuide() {
 
       <section id="why">
         <h2><span>01</span>Why these four</h2>
-        <p>I didn&apos;t want another list of project ideas, so I started from the job posts. Several people have counted the skills in AI engineer listings this year. The numbers don&apos;t line up perfectly, but the pattern does:</p>
+        <p>I didn&apos;t want another list of project ideas, so I started from the job posts. Several people have counted the skills in AI engineer listings this year. The numbers don&apos;t line up perfectly, but they all point the same way:</p>
         <div className="tw">
           <table>
             <thead>
@@ -50,14 +50,13 @@ export default function PortfolioProjectsGuide() {
             </tbody>
           </table>
         </div>
-        <p>And the role keeps growing: AI engineer was #1 on LinkedIn&apos;s Jobs on the Rise 2026 list.</p>
-        <p>Put those together and the job is agents that use tools, retrieval, and proof that it works. Each project below covers one part of that, and each comes with a starter that already runs.</p>
-        <p>One caveat: these are independent analyses with different samples. Treat them as direction, not exact market share.</p>
+        <p>AI engineer was also #1 on LinkedIn&apos;s Jobs on the Rise 2026 list.</p>
+        <p>These counts come from different people looking at different samples, so don&apos;t read them as exact market numbers.</p>
       </section>
 
       <section id="get">
         <h2><span>02</span>Get the starters</h2>
-        <p>Each starter is small enough to read in one sitting, runs locally, and has tests that pass without an API key. Add your key when you want the model in the loop.</p>
+        <p>Each starter is small enough to read in one sitting. The tests pass without an API key, so you only need a key when you want real model answers.</p>
         <div className="dls">
           <a className="dlb" href="/guides/ai-portfolio-projects/starters/ai-portfolio-starters.zip" download="ai-portfolio-starters.zip"><DownloadIcon />Download all four starters</a>
           <a className="dlb" href="/guides/ai-portfolio-projects/starters/agentic-rag-starter.zip" download="agentic-rag-starter.zip"><DownloadIcon />Download Agentic RAG</a>
@@ -135,7 +134,7 @@ pytest`}</code></pre>
       <section id="p2">
         <h2><span>04</span>Project 2: MCP data agent</h2>
         <p><b>What you build:</b> an MCP server that lets any AI client (Claude Code, Claude Desktop, Cursor) query a database in plain English. Three tools: see the schema, run read-only SQL, return a chart.</p>
-        <p><b>Why it matters:</b> it shows tool calling and MCP, and it raises the question every interviewer will ask: what stops the model from deleting your data?</p>
+        <p><b>Why it matters:</b> it shows tool calling and MCP, and it brings up a question you should expect in an interview: what stops the model from deleting your data?</p>
         <div className="shot"><img src="/guides/ai-portfolio-projects/img/mcp_intro.jpg" alt="MCP's own docs describe it as a standard way to connect AI apps to data sources, tools and workflows." /></div>
         <p className="cap">MCP&apos;s own docs describe it as a standard way to connect AI apps to data sources, tools and workflows.</p>
         <h3 className="sub">The guardrails, in code</h3>
@@ -167,7 +166,7 @@ def run_query(sql: str) -> str:
     except guards.QueryRejected as e:
         return json.dumps({"error": str(e)})`}</code></pre>
         <pre><code>claude mcp add shop-db -- python /full/path/to/server.py</code></pre>
-        <p>Note: the starter uses the current MCP Python SDK (2.x), where the server class is called MCPServer. Older tutorials call it FastMCP.</p>
+        <p>The starter uses the current MCP Python SDK (2.x), where the server class is called MCPServer. Older tutorials call it FastMCP.</p>
         <h3 className="sub">The eval plan</h3>
         <p>Execution accuracy: for each question, run a reference SQL query you wrote by hand, then check the agent&apos;s answer contains the same value. The starter ships 5 questions on a sample store database; grow it to 30+ with joins, date ranges and questions that sound easy but aren&apos;t (&quot;revenue&quot; when refunds exist).</p>
         <h3 className="sub">What to do next</h3>
@@ -182,7 +181,7 @@ def run_query(sql: str) -> str:
       <section id="p3">
         <h2><span>05</span>Project 3: Issue-solving agent</h2>
         <p><b>What you build:</b> a small benchmark of real GitHub issues from one repo, an agent that tries to fix them, and a harness that grades the fixes the way SWE-bench does.</p>
-        <p><b>Why it matters:</b> anyone can demo a coding agent. Measuring one honestly is rarer, and it&apos;s the same skill companies need to evaluate their own agents.</p>
+        <p><b>Why it matters:</b> anyone can demo a coding agent. Not many people can measure one properly, and companies need that to test their own agents.</p>
         <div className="shot"><img src="/guides/ai-portfolio-projects/img/swebench.jpg" alt="The official SWE-bench leaderboard. Verified is a human-filtered subset of 500 tasks." /></div>
         <p className="cap">The official SWE-bench leaderboard. Verified is a human-filtered subset of 500 tasks.</p>
         <h3 className="sub">How grading works</h3>
@@ -216,7 +215,7 @@ def run_query(sql: str) -> str:
       <section id="p4">
         <h2><span>06</span>Project 4: Production AI feature</h2>
         <p><b>What you build:</b> one AI feature behind a real endpoint: it picks a small or large model, streams the answer, gives up on slow responses, falls back to the other model on errors, logs tokens, latency and cost, and stops at a daily budget.</p>
-        <p><b>Why it matters:</b> this is the work after the demo. Cost, latency, and what happens when a model fails.</p>
+        <p><b>Why it matters:</b> this is the work that starts after the demo: cost, latency, and what happens when a model fails.</p>
         <div className="shot"><img src="/guides/ai-portfolio-projects/img/ui.jpg" alt='The starter running locally with the fake provider: the router picked the large model because of the word "explain".' /></div>
         <p className="cap">The starter running locally with the fake provider: the router picked the large model because of the word &quot;explain&quot;.</p>
         <h3 className="sub">Routing and fallback</h3>
@@ -263,17 +262,17 @@ def fallback_for(model: str) -> str:
         <div className="shot"><img src="/guides/ai-portfolio-projects/img/promptfoo.jpg" alt="An eval run in promptfoo: pass rates for two prompts, with cost and latency per run." /></div>
         <p className="cap">An eval run in promptfoo: pass rates for two prompts, with cost and latency per run.</p>
         <div className="qa"><i>01</i><b>An evals folder</b><p>Test cases, a script that runs them, and a results table in the README. That&apos;s the first thing I&apos;d look for.</p></div>
-        <div className="qa"><i>02</i><b>A live URL</b><p>A deployed demo beats a perfect repo. Keep it small and cheap; put a budget on it.</p></div>
+        <div className="qa"><i>02</i><b>A live URL</b><p>A demo people can open beats a perfect repo. Keep it small and cheap, and put a budget on it.</p></div>
         <div className="qa"><i>03</i><b>A README that explains decisions</b><p>Architecture diagram, what you tried, what you chose and why, what it costs to run.</p></div>
-        <div className="qa"><i>04</i><b>Numbers that moved</b><p>Recall went from 0.62 to 0.88 after hybrid search. Resolve rate went from 3/20 to 7/20. Those are the numbers I&apos;d put in the README.</p></div>
+        <div className="qa"><i>04</i><b>Numbers that moved</b><p>For example, recall going from 0.62 to 0.88 after hybrid search, or resolve rate going from 3/20 to 7/20. Those are the numbers I&apos;d put in the README.</p></div>
         <div className="qa"><i>05</i><b>A write-up</b><p>One post per project, with the numbers and what broke.</p></div>
       </section>
 
       <section id="skip">
         <h2><span>08</span>What to skip</h2>
         <div className="qa"><i>✕</i><b>Wrapper chatbots</b><p>A text box and one API call. Everyone has one.</p></div>
-        <div className="qa"><i>✕</i><b>Notebook-only work</b><p>No deployment, no tests, no evals: it stops before the hard part.</p></div>
-        <div className="qa"><i>✕</i><b>Fine-tuning as a default</b><p>Worth it when prompting and retrieval can&apos;t get there, and only with a before/after eval.</p></div>
+        <div className="qa"><i>✕</i><b>Notebook-only work</b><p>With no deployment, tests or evals, it stops before the hard part.</p></div>
+        <div className="qa"><i>✕</i><b>Fine-tuning as a default</b><p>Only do it when prompting and retrieval aren&apos;t enough, and run the same eval before and after.</p></div>
         <div className="qa"><i>✕</i><b>Ten shallow repos</b><p>Three or four documented, working projects beat a long list.</p></div>
         <div className="qa"><i>✕</i><b>Prompt engineering as the headline</b><p>It&apos;s expected. Show what you built with it instead.</p></div>
       </section>
