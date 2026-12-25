@@ -1,3 +1,4 @@
+import { added as usageAdded, description as usageDescription, title as usageTitle } from "@/app/guides/ai-coding-usage/share";
 import { added as weddingAdded, description as weddingDescription, title as weddingTitle } from "@/app/guides/openai-agents-wedding/share";
 import { added as chatgptDataAdded, description as chatgptDataDescription, title as chatgptDataTitle } from "@/app/guides/how-chatgpt-stores-data/share";
 import { added as aiYearAdded, description as aiYearDescription, title as aiYearTitle } from "@/app/guides/ai-in-2026/share";
@@ -32,6 +33,19 @@ export const HOME_GUIDE_COUNT = 3;
 
 // Newest first. Same-day order matches when each guide went up.
 export const guides: Guide[] = [
+  {
+    slug: "ai-coding-usage",
+    added: usageAdded,
+    title: usageTitle,
+    description: usageDescription,
+    line: "How to check your",
+    rest: "2026 AI coding usage.",
+    logos: [
+      "/guides/ai-tools-pyramid/logos/t/claudecode.svg",
+      "/guides/ai-tools-pyramid/logos/t/codex.png",
+      "/guides/ai-tools-pyramid/logos/t/cursor.svg",
+    ],
+  },
   {
     slug: "ai-in-2026",
     added: aiYearAdded,
