@@ -7,7 +7,7 @@ export default function AgentPatternsGuide() {
         <span>and check their work.</span>
       </h1>
       <p className="intro">
-        A model becomes an agent when it can decide the next step, take it, and keep going. Each pattern below shows how the loop works, a short code sketch, when it fits, and how it fails. The details were checked against the original papers and vendor docs in December 2026.
+        A model becomes an agent when it can decide the next step, take it, and keep going. Here are five patterns for building one, with short code sketches, when to use each, and how it goes wrong.
       </p>
       <nav aria-label="Sections">
         <a href="#basics">What makes something an agent</a>
@@ -31,21 +31,21 @@ export default function AgentPatternsGuide() {
         <div className="vs">
           <div>
             <b>Workflow</b>
-            <span>Your code decides the steps. The model fills in each step, but the path is fixed in advance. Predictable, cheap, easy to test.</span>
+            <span>Your code decides the steps. The model fills in each step, but the path is fixed in advance. It&apos;s predictable, cheap and easy to test.</span>
           </div>
           <div>
             <b>Agent</b>
-            <span>The model decides the steps. It picks the next action and tool based on what it has seen so far. Flexible, but slower, costlier and harder to control.</span>
+            <span>The model decides the steps. It picks the next action and tool based on what it has seen so far. It&apos;s more flexible, but slower, more expensive and harder to control.</span>
           </div>
         </div>
-        <p>Anthropic draws the same line: workflows run LLMs and tools through predefined code paths, while agents let the LLM direct its own process and tool use. In practice most production systems are a workflow with a few agent-like steps inside it.</p>
+        <p>Anthropic splits them the same way. Real systems are often a mix: a workflow with a few agent-like steps inside it.</p>
         <h3 className="sub">The building block: an augmented LLM</h3>
         <div className="shot"><img src="/guides/how-ai-agents-plan/img/augmented.png" alt="Augmented LLM diagram" /></div>
         <p className="cap">Anthropic&apos;s &quot;augmented LLM&quot;: a model that can search (retrieval), act (tools) and remember (memory). Every pattern below is built from this.</p>
         <h3 className="sub">The basic agent loop</h3>
         <div className="shot"><img src="/guides/how-ai-agents-plan/img/agent.png" alt="Agent loop diagram" /></div>
         <p className="cap">Anthropic&apos;s agent diagram: the model takes an action, reads the feedback from the environment, and loops. A person can step in, and the loop needs a clear stop condition.</p>
-        <p className="key"><span>Rule of thumb</span>If you can write the steps down ahead of time, build a workflow. Reach for an agent only when the path genuinely depends on what you find along the way.</p>
+        <p className="key"><span>Rule of thumb</span>If you can write the steps down ahead of time, build a workflow. Use an agent only when the next step depends on what you find along the way.</p>
       </section>
 
       <section id="react">
@@ -224,7 +224,7 @@ return draft  # best effort; flag for review`}</code></pre>
 
       <section id="hitl">
         <h2><span>06</span>Pattern 5: Human-in-the-loop</h2>
-        <p>The agent runs on its own for safe steps, but <b>pauses before risky ones</b> and waits for a person to approve, edit or reject. It&apos;s how you get automation speed with human control where mistakes are expensive.</p>
+        <p>The agent runs on its own for safe steps, but <b>pauses before risky ones</b> and waits for a person to approve, edit or reject. You still get the speed, and a person checks the steps where a mistake is expensive.</p>
         <div className="shot"><img src="/guides/how-ai-agents-plan/img/approval.png" alt="OpenAI Agents SDK approval code" /></div>
         <p className="cap">OpenAI Agents SDK: setting needsApproval on a tool makes the run pause before that tool executes. You resume it later with the person&apos;s decision.</p>
         <h3 className="sub">Decide by risk, not by tool</h3>
@@ -257,7 +257,7 @@ return draft  # best effort; flag for review`}</code></pre>
 
       <section id="workflows">
         <h2><span>07</span>The workflow patterns around them</h2>
-        <p>Anthropic&apos;s guide describes five <b>workflow</b> patterns that sit alongside the agent patterns above. They&apos;re often the better choice when the steps are known.</p>
+        <p>Anthropic&apos;s guide also has five <b>workflow</b> patterns. If you already know the steps, one of these is often the better choice.</p>
         <div className="tw">
           <table>
             <thead><tr><th>Workflow</th><th>How it works</th><th>Use it for</th></tr></thead>
@@ -276,7 +276,7 @@ return draft  # best effort; flag for review`}</code></pre>
 
       <section id="combine">
         <h2><span>08</span>Putting patterns together</h2>
-        <p>Real agents mix patterns. Here is how a customer support agent might use all five:</p>
+        <p>Real agents mix patterns. Here&apos;s how a customer support agent might use all five:</p>
         <ol className="steps">
           <li><b>Routing (workflow):</b> classify the message. Billing questions go to the billing agent.</li>
           <li><b>ReAct + tool use:</b> the agent looks up the account, reads the last invoice, checks the refund policy, one step at a time.</li>
@@ -301,7 +301,7 @@ return draft  # best effort; flag for review`}</code></pre>
             </tbody>
           </table>
         </div>
-        <p>Anthropic&apos;s advice after working with many teams: find the simplest solution that works, and only add complexity when it clearly improves results.</p>
+        <p>Anthropic&apos;s advice is to find the simplest thing that works, and only add complexity when it clearly improves the results.</p>
       </section>
 
       <section id="prod">
