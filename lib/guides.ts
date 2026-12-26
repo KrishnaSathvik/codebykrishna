@@ -1,3 +1,4 @@
+import { added as promptOpusAdded, description as promptOpusDescription, title as promptOpusTitle } from "@/app/guides/prompt-claude-opus-5-6/share";
 import { added as usageAdded, description as usageDescription, title as usageTitle } from "@/app/guides/ai-coding-usage/share";
 import { added as weddingAdded, description as weddingDescription, title as weddingTitle } from "@/app/guides/openai-agents-wedding/share";
 import { added as chatgptDataAdded, description as chatgptDataDescription, title as chatgptDataTitle } from "@/app/guides/how-chatgpt-stores-data/share";
@@ -33,6 +34,19 @@ export const HOME_GUIDE_COUNT = 3;
 
 // Newest first. Same-day order matches when each guide went up.
 export const guides: Guide[] = [
+  {
+    slug: "prompt-claude-opus-5-6",
+    added: promptOpusAdded,
+    title: promptOpusTitle,
+    description: promptOpusDescription,
+    line: "How to prompt Claude",
+    rest: "Opus 5.6 for big projects.",
+    logos: [
+      "/guides/what-people-told-ai/logos/anthropic.svg",
+      "/guides/ai-tools-pyramid/logos/t/claude.svg",
+      "/guides/ai-tools-pyramid/logos/t/claudecode.svg",
+    ],
+  },
   {
     slug: "ai-coding-usage",
     added: usageAdded,

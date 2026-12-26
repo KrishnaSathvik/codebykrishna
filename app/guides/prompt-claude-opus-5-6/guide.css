@@ -1,0 +1,59 @@
+.guide {
+  color-scheme: light dark;
+  --bg: light-dark(#fff, #0f1214);
+  --card: light-dark(#f5f5f5, #191d20);
+  --ink: light-dark(#0d0d0d, #eef1f2);
+  --mut: light-dark(#555, #a3aaae);
+  --ac: light-dark(#B4532F, #F0A98A);
+  --line: light-dark(#e6e6e6, #2a3034);
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 12px 0 0;
+  background: transparent;
+  color: var(--ink);
+  font: 16.5px/1.65 Inter, system-ui, sans-serif;
+}
+.guide * { box-sizing: border-box; min-width: 0; }
+.guide h1 { font-size: clamp(36px, 6.5vw, 58px); line-height: 1.03; letter-spacing: -0.035em; margin: 0; font-weight: 600; }
+.guide h1 span { color: var(--mut); }
+.guide .intro { color: var(--mut); margin: 16px 0 0; max-width: 62ch; font-size: 18px; }
+.guide nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 10px; width: 100%; }
+.guide nav a { background: var(--card); border-radius: 999px; padding: 7px 14px; color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 500; }
+.guide nav a:hover { outline: 2px solid var(--ac); }
+.guide section { border-top: 1px solid var(--line); padding: 34px 0 18px; scroll-margin-top: 88px; }
+.guide h2 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 14px; display: flex; gap: 12px; align-items: baseline; }
+.guide h2 span { font: 500 14px "Geist Mono", ui-monospace, monospace; color: var(--ac); }
+.guide p a, .guide .qa a, .guide .cap a { color: var(--ac); }
+.guide .shot { width: min(100%, 720px); margin: 14px auto 4px; background: #faf9f5; border: 1px solid var(--line); border-radius: 16px; padding: 12px; }
+.guide .shot img { width: 100%; display: block; }
+.guide .cap { font-size: 14px; color: var(--mut); margin: 0 0 12px; }
+.guide .shot + .cap { width: min(100%, 720px); margin: 0 auto 12px; }
+.guide .qa { background: var(--card); border-radius: 16px; padding: 14px 18px; margin: 10px 0; }
+.guide .qa b { display: block; font-size: 17px; }
+.guide .qa p { margin: 4px 0 0; color: var(--mut); }
+.guide .qa i { font: 500 12px "Geist Mono", ui-monospace, monospace; color: var(--ac); font-style: normal; margin-right: 8px; }
+.guide .pc { background: var(--card); border-radius: 20px; padding: 18px 18px 16px; margin: 14px 0; }
+.guide .pc .tg { display: inline-block; font: 500 11.5px "Geist Mono", ui-monospace, monospace; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ac); margin-bottom: 6px; }
+.guide .pc h4 { margin: 0 0 4px; font-size: 19px; letter-spacing: -0.01em; }
+.guide .pc .why { margin: 0 0 10px; color: var(--mut); font-size: 15px; }
+.guide .pc .pt { background: var(--bg); border-radius: 14px; padding: 13px 15px; font-size: 15px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; box-shadow: inset 0 0 0 1px var(--line); }
+.guide .pc .bt { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.guide .pc .bt button { font: 600 14.5px Inter, system-ui, sans-serif; border-radius: 999px; padding: 10px 16px; cursor: pointer; border: 0; }
+.guide .pc .cp { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px var(--line) !important; }
+.guide .pc .cp.ok { background: transparent; box-shadow: inset 0 0 0 2px var(--ac) !important; color: var(--ac); }
+.guide .src { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.guide .src li { background: var(--card); border-radius: 14px; }
+.guide .src a { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 16px; color: var(--ink); text-decoration: none; border-radius: 14px; }
+.guide .src a:hover { outline: 2px solid var(--ac); }
+.guide .src b { display: block; font-size: 16px; letter-spacing: -0.01em; }
+.guide .src small { display: block; margin-top: 2px; color: var(--mut); font-size: 14px; font-weight: 500; }
+.guide .src a > span:last-child { color: var(--ac); font-weight: 600; flex-shrink: 0; }
+.guide .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; width: 100%; min-height: 0; padding: 0; border-radius: 0; background: none; font-weight: inherit; }
+.guide .pair > div { background: var(--card); border-radius: 16px; padding: 14px 16px; }
+.guide .pair > div:last-child { box-shadow: inset 0 0 0 2px var(--ink); }
+.guide .pair b { display: block; font-size: 17px; }
+.guide .pair p { margin: 4px 0 0; color: var(--mut); }
+@media (max-width: 700px) {
+  .guide .pair { grid-template-columns: 1fr; }
+}
