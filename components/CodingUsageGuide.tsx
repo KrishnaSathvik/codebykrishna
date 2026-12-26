@@ -5,11 +5,15 @@ const full = [
   { name: "OpenAI Codex", logo: "codex.png" },
   { name: "Gemini CLI", logo: "gemini-cli.png" },
   { name: "Antigravity", logo: "antigravity.svg" },
+  { name: "GitHub Copilot CLI", logo: "copilot.svg" },
+  { name: "Grok Build", logo: "grok.svg" },
+  { name: "Cline", logo: "cline.svg" },
   { name: "OpenCode", logo: "opencode.svg" },
   { name: "Amp", logo: "amp.svg" },
   { name: "Pi Agent", logo: "pi.svg" },
   { name: "Qwen Code", logo: "qwen-code.svg" },
   { name: "Kimi CLI", logo: "kimi.png" },
+  { name: "Muse Code", logo: "muse-code.svg" },
 ];
 
 const partial = [
@@ -76,12 +80,13 @@ npx stackpulse@latest --recap --username yourhandle`}</code></pre>
 
       <section id="tools">
         <h2><span>04</span>What it can and can&apos;t see</h2>
-        <p>StackPulse reads 13 tools, and it can only show what each one saves. These nine give you sessions, tokens, estimated cost and models:</p>
+        <p>StackPulse reads 17 tools, and it can only show what each one saves. These 13 give you sessions, tokens, cost and models:</p>
         <ul className="chips">
           {full.map((tool) => (
             <li key={tool.name}><span className="tn"><img src={`${LOGOS}/${tool.logo}`} alt="" />{tool.name}</span></li>
           ))}
         </ul>
+        <p>For most of them, the cost is an estimate. Grok Build and Cline save their own. Copilot CLI shows what GitHub charged you in AI credits when the session saved it, and an estimate when it didn&apos;t.</p>
         <p>The other four give you less:</p>
         <div className="tw">
           <table>
@@ -98,10 +103,11 @@ npx stackpulse@latest --recap --username yourhandle`}</code></pre>
             </tbody>
           </table>
         </div>
-        <p>Your real year may be bigger than your picture. Three things go missing:</p>
+        <p>Your real year may be bigger than your picture. Four things go missing:</p>
         <div className="qa"><i>1</i><b>Old Claude Code sessions</b><p>Sessions you run in the terminal get deleted from your computer after 30 days by default, and StackPulse can&apos;t count what&apos;s gone. To keep a full year from now on, set <code>&quot;cleanupPeriodDays&quot;: 365</code> in <code>~/.claude/settings.json</code>. Those files hold your chats in plain text, so only do it on a computer you trust.</p></div>
         <div className="qa"><i>2</i><b>Your other computers</b><p>It only sees the machine you run it on. If you use two laptops, run it on both.</p></div>
-        <div className="qa"><i>3</i><b>Tools that aren&apos;t on the list</b><p>You can type in the numbers yourself under <b className="in">Customize report</b>. They go in the full report, not the recap.</p></div>
+        <div className="qa"><i>3</i><b>Copilot in your editor</b><p>Only the Copilot CLI counts. Chat and suggestions inside your editor don&apos;t.</p></div>
+        <div className="qa"><i>4</i><b>Tools that aren&apos;t on the list</b><p>StackPulse can&apos;t see those at all. If a tool is on the list but wasn&apos;t found, you can type in its numbers under <b className="in">Customize report</b>. They go in the full report, not the recap.</p></div>
       </section>
 
       <section id="read">
@@ -122,7 +128,7 @@ npx stackpulse@latest --recap --username yourhandle`}</code></pre>
           </table>
         </div>
         <p>To see your own split, run <code>npx stackpulse@latest --details</code>.</p>
-        <div className="qa"><i>2</i><b>The cost isn&apos;t your bill</b><p>&quot;est.&quot; means it was worked out from API list prices. If you&apos;re on a subscription like Claude Max or ChatGPT Plus, you paid your plan&apos;s price instead. &quot;rec.&quot; means the tool saved the cost itself.</p></div>
+        <div className="qa"><i>2</i><b>The cost isn&apos;t your bill</b><p>&quot;est.&quot; means it was worked out from API list prices. If you&apos;re on a subscription like Claude Max or ChatGPT Plus, you paid your plan&apos;s price instead. &quot;rec.&quot; means the tool saved the cost itself, and &quot;mixed&quot; means some of each.</p></div>
         <div className="qa"><i>3</i><b>A dash isn&apos;t zero</b><p>It means the tool doesn&apos;t save that number. A model with no published price says &quot;no price&quot;, and a tool marked &quot;incomplete&quot; could only be partly read, so its real total may be higher.</p></div>
         <div className="qa"><i>4</i><b>More tokens doesn&apos;t mean more work</b><p>One long agent session on a big repo can burn through a lot of them. Active days, streaks and sessions say more about how you work.</p></div>
       </section>
