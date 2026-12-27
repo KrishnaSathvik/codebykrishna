@@ -163,7 +163,7 @@ function Numbers({ head, rows }: { head: [string, string]; rows: [string, string
         </thead>
         <tbody>
           {rows.map(([what, value]) => (
-            <tr key={what}><td>{what}</td><td data-label={head[1]}>{value}</td></tr>
+            <tr key={what}><td>{what}</td><td>{value}</td></tr>
           ))}
         </tbody>
       </table>
@@ -276,6 +276,7 @@ export default function CaseStudiesGuide() {
         <h3 className="sub">What they did</h3>
         <p>They went through the steps one by one and took out the waste. Some keyword searches rarely found anything, so those went. Some steps were waiting on each other for no reason, so now they run at the same time. Ranking used to wait for display details it didn&apos;t need, and now those load separately.</p>
         <p>They also used hedging. If a request is slow, you send a second one and take whichever answer comes back first.</p>
+        <p>Here&apos;s how much time each change saved:</p>
         <Numbers head={["Change", "Time saved"]} rows={[
           ["Drop searches that rarely find anything", "About 120 ms"],
           ["Look up a product once, not once per store item", "About 50 ms"],
@@ -329,7 +330,8 @@ export default function CaseStudiesGuide() {
         <div className="shot wide" tabIndex={0}><img src={`${IMG}/doordash.jpg`} width={1400} height={844} alt="DoorDash's diagram. On the left, a model with search built in. On the right, their own service sits between the model and five search companies, with two caches, fallbacks and logging." loading="lazy" /></div>
         <p className="cap">Built-in search on the left, DoorDash&apos;s own service on the right. Diagram from DoorDash.</p>
         <h3 className="sub">The numbers</h3>
-        <Numbers head={["Test", "Built-in → their own"]} rows={[
+        <p>Built-in search is on the left of each arrow, and their own is on the right.</p>
+        <Numbers head={["Test", "Result"]} rows={[
           ["Accuracy, 7,988 retail searches", "93.40% → 93.90%"],
           ["Cost per 1,000 of those", "$7.90 → $0.11"],
           ["Accuracy, 2,335 rare searches", "87.62% → 87.79%"],

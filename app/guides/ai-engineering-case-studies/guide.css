@@ -58,6 +58,7 @@
 .guide .src small { display: block; margin-top: 2px; color: var(--mut); font-size: 14px; font-weight: 500; }
 .guide .src a > span:last-child { color: var(--ac); font-weight: 600; flex-shrink: 0; }
 @media (max-width: 700px) {
+  .guide h1 { font-size: clamp(30px, 8.7vw, 36px); }
   .guide .shot.wide img { width: 700px; max-width: none; }
   .guide pre { font-size: 13px; }
   .guide .tw { overflow-x: visible; }
@@ -73,14 +74,5 @@
   .guide td:first-child,
   .guide td:last-child { background: transparent; padding: 0; border-radius: 0; white-space: normal; }
   .guide td:first-child { font-weight: 600; }
-  .guide td + td { margin-top: 8px; font-weight: 400; }
-  .guide td[data-label]::before {
-    content: attr(data-label);
-    display: block;
-    margin-bottom: 2px;
-    font: 500 12px "Geist Mono", ui-monospace, monospace;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--mut);
-  }
+  .guide td + td { margin-top: 2px; font-weight: 400; }
 }
