@@ -1,3 +1,4 @@
+import { added as casesAdded, description as casesDescription, title as casesTitle } from "@/app/guides/ai-engineering-case-studies/share";
 import { added as promptOpusAdded, description as promptOpusDescription, title as promptOpusTitle } from "@/app/guides/prompt-claude-opus-5-6/share";
 import { added as usageAdded, description as usageDescription, title as usageTitle } from "@/app/guides/ai-coding-usage/share";
 import { added as weddingAdded, description as weddingDescription, title as weddingTitle } from "@/app/guides/openai-agents-wedding/share";
@@ -34,6 +35,19 @@ export const HOME_GUIDE_COUNT = 3;
 
 // Newest first. Same-day order matches when each guide went up.
 export const guides: Guide[] = [
+  {
+    slug: "ai-engineering-case-studies",
+    added: casesAdded,
+    title: casesTitle,
+    description: casesDescription,
+    line: "How Netflix, Uber",
+    rest: "and DoorDash ship AI.",
+    logos: [
+      "/guides/ai-engineering-case-studies/logos/netflix.svg",
+      "/guides/ai-engineering-case-studies/logos/uber.svg",
+      "/guides/ai-engineering-case-studies/logos/doordash.svg",
+    ],
+  },
   {
     slug: "prompt-claude-opus-5-6",
     added: promptOpusAdded,
