@@ -123,7 +123,7 @@ def check_judge(judge, human):                  # lists of "pass" and "fail"
 
 # 40 chats, 4 real failures, and a judge that passes everything
 human = ["fail"] * 4 + ["pass"] * 36
-print(check_judge(["pass"] * 40, human))        # (0.0, 0.0)
+print(check_judge(["pass"] * 40, human))        # (0.0, 0.0), yet it agrees on 36 of 40
 
 def ci95(pass_rate, n):
     margin = 1.96 * sqrt(pass_rate * (1 - pass_rate) / n)
@@ -228,7 +228,7 @@ export default function CaseStudiesGuide() {
         <p>They turned the loops into one big matrix multiplication, so every new title is compared with the whole history at once. The first version was about 5% slower. It created big new arrays for every request, and cleaning those up took time.</p>
         <p>So they fixed the memory first, with flat arrays that get reused. Then they moved to Java&apos;s Vector API, which lets the CPU do the same math on 4 or 8 numbers in one go. That trick is called SIMD.</p>
         <p>About 98% of requests scored a single title. But the other 2% were big batches that held about half of all the titles, so batching was worth it.</p>
-        <div className="shot"><img src={`${IMG}/netflix.jpg`} width={1389} height={868} alt="Netflix's chart of CPU per request over 90 minutes. The new version's line sits about 10% below the old one." loading="lazy" /></div>
+        <div className="shot"><img src={`${IMG}/netflix.jpg`} width={1389} height={636} alt="Netflix's chart of CPU per request over 90 minutes. The new version's line sits about 10% below the old one." loading="lazy" /></div>
         <p className="cap">CPU per request on the old version (blue) and the new one (brown). Chart from Netflix.</p>
         <h3 className="sub">The numbers</h3>
         <Numbers head={["What", "Result"]} rows={[
