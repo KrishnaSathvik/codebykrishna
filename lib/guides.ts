@@ -1,3 +1,4 @@
+import { added as learnAdded, description as learnDescription, title as learnTitle } from "@/app/guides/learn-ai-engineering-2027/share";
 import { added as casesAdded, description as casesDescription, title as casesTitle } from "@/app/guides/ai-engineering-case-studies/share";
 import { added as promptOpusAdded, description as promptOpusDescription, title as promptOpusTitle } from "@/app/guides/prompt-claude-opus-5-6/share";
 import { added as usageAdded, description as usageDescription, title as usageTitle } from "@/app/guides/ai-coding-usage/share";
@@ -35,6 +36,19 @@ export const HOME_GUIDE_COUNT = 3;
 
 // Newest first. Same-day order matches when each guide went up.
 export const guides: Guide[] = [
+  {
+    slug: "learn-ai-engineering-2027",
+    added: learnAdded,
+    title: learnTitle,
+    description: learnDescription,
+    line: "How to learn AI",
+    rest: "engineering in 2027.",
+    logos: [
+      "/guides/how-rag-answers/logos/python.svg",
+      "/guides/how-rag-answers/logos/huggingface.svg",
+      "/guides/ai-tools-pyramid/logos/t/claude.svg",
+    ],
+  },
   {
     slug: "ai-engineering-case-studies",
     added: casesAdded,

@@ -15,7 +15,7 @@ export const skillsIndex = {
 export const guidesIndex = {
   title: "Guides on AI models, tools, and how they work",
   description:
-    "Written guides on how Netflix, Uber and DoorDash ship AI, what happened in AI in 2026, checking your AI coding usage, prompting Claude Opus 5.6 for big projects, how ChatGPT stores data, OpenAI's wedding agents, Claude Opus 5.6, GPT-Ada, Gemini Helium, SQL window functions, RAG, AI agents, AI portfolio projects, and which AI tools are worth paying for.",
+    "Written guides on how to learn AI engineering in 2027, how Netflix, Uber and DoorDash ship AI, what happened in AI in 2026, checking your AI coding usage, prompting Claude Opus 5.6 for big projects, how ChatGPT stores data, OpenAI's wedding agents, Claude Opus 5.6, GPT-Ada, Gemini Helium, SQL window functions, RAG, AI agents, AI portfolio projects, and which AI tools are worth paying for.",
 };
 
 const skillSearch: Record<string, { title: string; description: string }> = {
