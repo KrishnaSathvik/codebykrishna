@@ -29,8 +29,7 @@
 .guide th { text-align: left; font: 500 12px "Geist Mono", ui-monospace, monospace; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mut); padding: 0 14px; }
 .guide td { background: var(--card); padding: 12px 14px; vertical-align: top; overflow-wrap: break-word; }
 .guide td:first-child { border-radius: 12px 0 0 12px; }
-.guide td:last-child { width: 1%; white-space: nowrap; font-weight: 600; }
-.guide td:last-child { border-radius: 0 12px 12px 0; }
+.guide td:last-child { border-radius: 0 12px 12px 0; width: 120px; font-weight: 600; }
 .guide td a, .guide p a, .guide .qa a, .guide .cap a, .guide li a { color: var(--ac); }
 .guide td a { font-weight: 600; }
 .guide .cap { font-size: 14px; color: var(--mut); margin: 0 0 12px; }
@@ -81,7 +80,6 @@
   .guide tr { background: var(--card); border-radius: 12px; padding: 12px 14px; }
   .guide td,
   .guide td:first-child,
-  .guide td:last-child { background: transparent; padding: 0; border-radius: 0; white-space: normal; }
-  .guide td:first-child { font-weight: 600; }
-  .guide td + td { margin-top: 2px; font-weight: 400; }
+  .guide td:last-child { background: transparent; padding: 0; border-radius: 0; width: auto; }
+  .guide td:last-child { margin-top: 2px; }
 }
