@@ -21,7 +21,7 @@
 .guide nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 10px; width: 100%; }
 .guide nav a { background: var(--card); border-radius: 999px; padding: 7px 14px; color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 500; }
 .guide nav a:hover { outline: 2px solid var(--ac); }
-.guide section { border-top: 1px solid var(--line); padding: 34px 0 18px; scroll-margin-top: 88px; }
+.guide section { border-top: 1px solid var(--line); padding: 34px 0 18px; scroll-margin-top: 0; }
 .guide h2 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 14px; display: flex; gap: 12px; align-items: baseline; }
 .guide h2 span { font: 500 14px "Geist Mono", ui-monospace, monospace; color: var(--ac); }
 .guide .tw { overflow-x: auto; margin: 14px 0; width: 100%; }
@@ -45,7 +45,7 @@
 .guide .year b { font-size: 18px; letter-spacing: -0.01em; margin-bottom: 4px; }
 .guide .year span { color: var(--mut); }
 .guide .year em { font-style: normal; font-weight: 600; color: var(--ink); }
-.guide .mo { background: var(--card); border-radius: 20px; padding: 20px 22px; margin: 14px 0; scroll-margin-top: 92px; }
+.guide .mo { background: var(--card); border-radius: 20px; padding: 20px 22px; margin: 14px 0; scroll-margin-top: 8px; }
 .guide .mh { display: flex; align-items: center; gap: 12px; margin: 0; font-size: 21px; letter-spacing: -0.01em; }
 .guide .mh span { background: var(--ink); color: var(--bg); font: 500 13px "Geist Mono", ui-monospace, monospace; letter-spacing: 0.06em; text-transform: uppercase; border-radius: 9px; padding: 5px 10px; }
 .guide .mo p { margin: 8px 0 0; }
