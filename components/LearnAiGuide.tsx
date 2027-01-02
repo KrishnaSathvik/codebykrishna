@@ -16,7 +16,7 @@ const year = [
   { id: "jan", month: "Jan", skill: "Python", learn: "CS50's Python course, weeks 0 to 4 and 6", build: "A script that pulls data from an API" },
   { id: "feb", month: "Feb", skill: "How LLMs work", learn: "3Blue1Brown, then Karpathy", build: "One attention step by hand" },
   { id: "mar", month: "Mar", skill: "Your first LLM app", learn: "Claude Platform 101 and the docs", build: "Messy notes to clean JSON" },
-  { id: "apr", month: "Apr", skill: "RAG", learn: "Hugging Face's beginner RAG post", build: "A bot that answers from your notes" },
+  { id: "apr", month: "Apr", skill: "RAG", learn: "Hugging Face's simple RAG post", build: "A bot that answers from your notes" },
   { id: "may", month: "May", skill: "Tool calling", learn: "Claude Platform 101, the tool use lesson", build: "An assistant that reads a real API" },
   { id: "jun", month: "Jun", skill: "MCP", learn: "Hugging Face's MCP course", build: "An MCP server over your data" },
   { id: "jul", month: "Jul", skill: "Agent basics", learn: "Hugging Face's Agents Course, unit 1", build: "A research agent that shows its sources" },
@@ -35,7 +35,7 @@ const sources = [
   { href: "https://platform.claude.com/docs/en/about-claude/pricing", title: "Claude API pricing", note: "Anthropic's docs, for the cost example in March" },
   { href: "https://code.claude.com/docs/en/setup", title: "Claude Code setup", note: "Anthropic's docs, on which accounts include it" },
   { href: "https://huggingface.co/learn/agents-course/unit0/introduction", title: "Agents Course", note: "Hugging Face, with the hours, the certificate and the full list of units" },
-  { href: "https://anthropic.com/engineering/demystifying-evals-for-ai-agents", title: "Demystifying evals for AI agents", note: "Anthropic's engineering blog, January 9, 2026" },
+  { href: "https://www.anthropic.com/research/demystifying-evals-for-ai-agents", title: "Demystifying evals for AI agents", note: "Anthropic, January 9, 2026" },
   { href: "https://genai.owasp.org/top-10-for-llm-applications-2026/", title: "Top 10 for LLM Applications 2026", note: "OWASP's list of security risks" },
 ];
 
@@ -96,7 +96,7 @@ export default function LearnAiGuide() {
         <div className="qa"><i>1</i><b>Build something every month</b><p>Small is fine. A finished small thing teaches you more than a half-built big one.</p></div>
         <div className="qa"><i>2</i><b>Write down what broke</b><p>The bug you fixed is what you&apos;ll talk about in an interview. Keep notes in the repo.</p></div>
         <div className="qa"><i>3</i><b>Put it where people can see it</b><p>A public repo, a short demo video, a post. Work nobody can see doesn&apos;t help you get hired.</p></div>
-        <p>The learning is free. Some of the building isn&apos;t. From March on you&apos;ll need a little API credit to call a model, and September&apos;s coding agent needs a paid plan or API credit too. I checked every link here on January 2, 2027.</p>
+        <p>The learning is free. Some of the building isn&apos;t. From March on you&apos;ll need a little API credit to call a model, and September&apos;s coding agent needs a paid plan or API credit too. Every link here was checked on January 2, 2027.</p>
       </section>
 
       <section id="why">
@@ -154,7 +154,7 @@ export default function LearnAiGuide() {
         ]} />
         <Month id="mar" month="Mar" skill="Your first LLM app" why="This is where you stop reading and start building. A lot of AI work is just calling a model well." rows={[
           ["Learn", "API keys, messages, system prompts, getting JSON back, streaming, retries, and what a call costs in tokens."],
-          ["From", <><Logo name="claude" /><Ext href="https://academy.claude.com/courses/claude-platform-101/what-is-the-claude-platform">Claude Platform 101</Ext> on Claude Academy, Anthropic&apos;s course site. Do the lessons on your first API call and choosing a model. Their code is in TypeScript, so follow along with the Python in the <Ext href="https://platform.claude.com/docs/en/get-started">quickstart</Ext>. The course skips a few things you need, so read the docs on <Ext href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs">JSON output</Ext>, <Ext href="https://platform.claude.com/docs/en/build-with-claude/streaming">streaming</Ext> and <Ext href="https://platform.claude.com/docs/en/api/errors">errors and retries</Ext>. The ideas work with any provider.</>],
+          ["From", <><Logo name="claude" /><Ext href="https://academy.claude.com/courses/claude-platform-101/what-is-the-claude-platform">Claude Platform 101</Ext> on Claude Academy, Anthropic&apos;s course site. Do the lessons on your first API call and choosing a model. Most of its code is in TypeScript, so follow along with the Python in the <Ext href="https://platform.claude.com/docs/en/get-started">quickstart</Ext>. The course skips a few things you need, so read the docs on <Ext href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs">JSON output</Ext>, <Ext href="https://platform.claude.com/docs/en/build-with-claude/streaming">streaming</Ext> and <Ext href="https://platform.claude.com/docs/en/api/errors">errors and retries</Ext>. The ideas work with any provider.</>],
           ["Build", "A tool that takes messy meeting notes and returns clean JSON: who, what, by when. If the JSON is wrong, it should say so loudly."],
           ["Cost", <>Small models are cheap. Claude Haiku 5.5 is <Ext href="https://platform.claude.com/docs/en/about-claude/pricing">$0.10 per million tokens in and $0.50 per million out</Ext>, so one page of notes costs a fraction of a cent.</>],
           ["Done when", "You know what one run costs, and bad output doesn't crash it."],
@@ -167,7 +167,7 @@ export default function LearnAiGuide() {
         <p>Now you give the model things it doesn&apos;t have: your documents and your tools.</p>
         <Month id="apr" month="Apr" skill="RAG" why="Models don't know your data. RAG searches it first, then hands the model the right pages to answer from." rows={[
           ["Learn", "Splitting documents into chunks, embeddings, vector search, putting results in the prompt, citing sources, and saying “I don't know”."],
-          ["From", <><Logo name="hf" />Hugging Face&apos;s <Ext href="https://huggingface.co/blog/ngxson/make-your-own-rag">Make your own RAG</Ext>. You build a tiny one from scratch and it runs on your own computer, with no API key. It doesn&apos;t cover citations or saying “I don&apos;t know”. My guide on <Link href="/guides/how-rag-answers">how RAG answers from your documents</Link> does, with code you can run. When you want more, try their <Ext href="https://huggingface.co/learn/cookbook/advanced_rag">advanced RAG cookbook</Ext>, but that one needs a GPU.</>],
+          ["From", <><Logo name="hf" /><Ext href="https://huggingface.co/blog/ngxson/make-your-own-rag">Code a simple RAG from scratch</Ext> on Hugging Face. You build a tiny one and it runs on your own computer, with no API key. It doesn&apos;t cover citations or saying “I don&apos;t know”. My guide on <Link href="/guides/how-rag-answers">how RAG answers from your documents</Link> does, with code you can run. When you want more, try their <Ext href="https://huggingface.co/learn/cookbook/advanced_rag">advanced RAG cookbook</Ext>, but that one needs a GPU.</>],
           ["Build", "A bot that answers questions from your own notes or a folder of PDFs, and shows which passage each answer came from."],
           ["Done when", "You ask it something that isn't in your notes and it says so, instead of making something up."],
           ["Watch out", "Blaming the model. When RAG gives a bad answer, it's often the search that failed. Look at what it found first."],
@@ -182,7 +182,7 @@ export default function LearnAiGuide() {
         <Month id="jun" month="Jun" skill="MCP" why="MCP is a common plug for tools and data. Build a tool once, and many AI apps can use it." rows={[
           ["Learn", "What servers and clients are, and the three things a server can offer: tools, resources and prompts."],
           ["From", <><Logo name="hf" />Hugging Face&apos;s <Ext href="https://huggingface.co/learn/mcp-course/unit0/introduction">MCP course</Ext>, which is free and made with Anthropic. Keep the <Logo name="mcp" /><Ext href="https://modelcontextprotocol.io/docs/getting-started/intro">official MCP docs</Ext> open next to it. If you&apos;d rather go straight to building, Claude Academy has <Ext href="https://academy.claude.com/courses/build-an-mcp-server/choose-how-claude-reaches-your-system">Build an MCP server</Ext>.</>],
-          ["Build", "An MCP server over something of yours: your notes, a small database, a folder. Connect it to an AI app you already use."],
+          ["Build", "An MCP server over something of yours: your notes, a small database, a folder. Connect it to an AI app on your computer."],
           ["Done when", "You ask the app a question and see your own server answer it."],
           ["Watch out", "Too many tools. Five clear ones beat thirty vague ones, because the model has to choose between them."],
         ]} />
@@ -220,7 +220,7 @@ export default function LearnAiGuide() {
         <p>This is the part most plans skip, and it&apos;s the part those survey numbers point at. Anyone can get an agent to produce an answer. Fewer people can show the answer is good.</p>
         <Month id="oct" month="Oct" skill="Evals" why="Without tests, every change is a guess. Evals turn “seems better” into a number." rows={[
           ["Learn", "Writing test questions with known good answers, simple pass or fail rules, using a model as a judge, and checking that judge yourself."],
-          ["From", <><Logo name="claude" /><Ext href="https://academy.claude.com/courses/introduction-to-evals/when-to-use-what-model">Introduction to evals</Ext> on Claude Academy, four short lessons. Then read Anthropic&apos;s <Ext href="https://anthropic.com/engineering/demystifying-evals-for-ai-agents">Demystifying evals for AI agents</Ext>, which says 20 to 50 simple tasks is a great start.</>],
+          ["From", <><Logo name="claude" /><Ext href="https://academy.claude.com/courses/introduction-to-evals/when-to-use-what-model">Introduction to evals</Ext> on Claude Academy, four short lessons. Then read Anthropic&apos;s <Ext href="https://www.anthropic.com/research/demystifying-evals-for-ai-agents">Demystifying evals for AI agents</Ext>, which says 20 to 50 simple tasks is a great start.</>],
           ["Build", "30 test questions for your August agent, or July's if you skipped August. Run them automatically every time you change it."],
           ["Done when", "You change a prompt, the pass rate moves, and you can say why."],
           ["Watch out", <>Trusting the judge. Label 30 answers yourself and compare. Look hardest at the ones you failed, because a judge that passes everything can still agree with you most of the time. <Link href="/guides/ai-engineering-case-studies#lyft">Lyft checks its judge too</Link>.</>],
